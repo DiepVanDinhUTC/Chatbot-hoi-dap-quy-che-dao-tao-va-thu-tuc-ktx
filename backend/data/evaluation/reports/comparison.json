@@ -1,0 +1,5285 @@
+{
+  "started_at": "2026-12-21T14:30:00.245979+00:00",
+  "python": "3.12.16",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "transformers": "5.27.1",
+    "sentence-transformers": "5.7.0",
+    "qdrant-client": "1.20.1",
+    "underthesea": "8.3.0",
+    "pyvi": "0.1.1"
+  },
+  "dataset": "retrieval-dev.jsonl",
+  "reranker": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+  },
+  "reranker_max_tokens": 1024,
+  "reranker_overflow": "window_max",
+  "tokenizer": "underthesea",
+  "reports": [
+    {
+      "model_id": "{\"max_tokens\": 8192, \"model\": \"BAAI/bge-m3\", \"normalize\": true, \"overflow\": \"window\", \"overlap_chars\": 80, \"passage_prefix\": \"\", \"preprocessing\": \"none\", \"query_prefix\": \"\", \"revision\": \"5617a9f61b028005a4858fdac845db406aefb181\"}",
+      "query_count": 18,
+      "corpus_sha256": "5e4184a95f8d4e2f44ba9a842fa981e2f2d13a0dd4c66d6f80a2d91382da6819",
+      "metric_unit": "distinct parents within retrieved child candidates",
+      "k": 6,
+      "branch_k": 30,
+      "fusion_k": 30,
+      "mean_query_seconds": 1.7136485833333508,
+      "mean_stage_seconds": {
+        "dense": 0.05640571666541897,
+        "sparse": 0.0033757555550740412,
+        "fusion": 6.47222235177954e-05,
+        "rerank": 1.6536632555532076
+      },
+      "metrics": {
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "sparse": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "fused": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "reranked": {
+          "recall": 1.0,
+          "mrr": 0.9722222222222222,
+          "ndcg": 0.9794960974206366
+        }
+      },
+      "queries": [
+        {
+          "query": "Điều 15 của Quy chế nội trú quy định hoạt động hội họp phải kết thúc lúc nào?",
+          "seconds": 1.696454500008258,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.05803459999151528,
+            "sparse": 0.004371300005004741,
+            "fusion": 7.570000889245421e-05,
+            "rerank": 1.6338924999872688
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0025:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0018:parent"
+            ],
+            "sparse": [
+              "QD2506_S0025:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0020:parent"
+            ],
+            "fused": [
+              "QD2506_S0025:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0014:parent"
+            ],
+            "reranked": [
+              "QD2506_S0025:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0041:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0025:parent"
+          ]
+        },
+        {
+          "query": "Muốn tổ chức sinh hoạt câu lạc bộ trong ký túc xá thì phải xin phép ai?",
+          "seconds": 1.7135840999981156,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.05201139999553561,
+            "sparse": 0.003053899999940768,
+            "fusion": 6.120000034570694e-05,
+            "rerank": 1.6582979999948293
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0025:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0015:parent"
+            ],
+            "sparse": [
+              "QD2506_S0025:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0039:parent"
+            ],
+            "fused": [
+              "QD2506_S0025:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0014:parent"
+            ],
+            "reranked": [
+              "QD2506_S0025:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0009:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0025:parent"
+          ]
+        },
+        {
+          "query": "Khi đến nhận phòng ký túc xá sinh viên phải mang theo giấy tờ gì?",
+          "seconds": 1.7330622000008589,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.057836699998006225,
+            "sparse": 0.0030147000070428476,
+            "fusion": 6.629999552387744e-05,
+            "rerank": 1.6719486999936635
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0022:parent"
+            ],
+            "sparse": [
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0041:parent"
+            ],
+            "fused": [
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0040:parent"
+            ],
+            "reranked": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0018:parent"
+          ]
+        },
+        {
+          "query": "Tôi không ở nội trú nữa, cần làm gì để trả phòng và nhận lại tiền thế chân tài sản?",
+          "seconds": 1.6806110000034096,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.05819480000354815,
+            "sparse": 0.0020978999964427203,
+            "fusion": 5.339999916031957e-05,
+            "rerank": 1.620107700000517
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0023:parent"
+            ],
+            "sparse": [
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0020:parent"
+            ],
+            "fused": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0012:parent"
+            ],
+            "reranked": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0027:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0018:parent"
+          ]
+        },
+        {
+          "query": "Có chứng chỉ B1 thì có được miễn học ngoại ngữ không?",
+          "seconds": 2.4232409999967786,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.11682000001019333,
+            "sparse": 0.003771099989535287,
+            "fusion": 7.850000110920519e-05,
+            "rerank": 2.3024422000016784
+          },
+          "parent_rankings": {
+            "dense": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0063:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0152:parent",
+              "sotaysinhvienk64_S0034:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0014:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0060:parent",
+              "sotaysinhvienk64_S0050:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0026:parent",
+              "sotaysinhvienk64_S0061:parent"
+            ],
+            "sparse": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0035:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0021:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0060:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0095:parent",
+              "sotaysinhvienk64_S0073:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0026:parent",
+              "sotaysinhvienk64_S0093:parent",
+              "sotaysinhvienk64_S0118:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0113:parent",
+              "sotaysinhvienk64_S0082:parent",
+              "sotaysinhvienk64_S0050:parent",
+              "sotaysinhvienk64_S0130:parent",
+              "sotaysinhvienk64_S0029:parent"
+            ],
+            "fused": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0060:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0050:parent",
+              "sotaysinhvienk64_S0063:parent",
+              "sotaysinhvienk64_S0035:parent",
+              "sotaysinhvienk64_S0152:parent",
+              "sotaysinhvienk64_S0034:parent",
+              "sotaysinhvienk64_S0021:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0014:parent",
+              "sotaysinhvienk64_S0095:parent",
+              "sotaysinhvienk64_S0073:parent",
+              "sotaysinhvienk64_S0026:parent",
+              "sotaysinhvienk64_S0093:parent"
+            ],
+            "reranked": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0046:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "sotaysinhvienk64_S0042:parent"
+          ]
+        },
+        {
+          "query": "Chuẩn đầu ra ngoại ngữ khi tốt nghiệp tương đương bậc mấy khung châu Âu?",
+          "seconds": 2.032065799998236,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.048037999993539415,
+            "sparse": 0.004589899996062741,
+            "fusion": 7.980001100804657e-05,
+            "rerank": 1.9792164999962552
+          },
+          "parent_rankings": {
+            "dense": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0026:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0152:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0030:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0118:parent",
+              "sotaysinhvienk64_S0037:parent",
+              "sotaysinhvienk64_S0027:parent"
+            ],
+            "sparse": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0037:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0030:parent",
+              "sotaysinhvienk64_S0156:parent",
+              "sotaysinhvienk64_S0117:parent",
+              "sotaysinhvienk64_S0022:parent",
+              "sotaysinhvienk64_S0026:parent"
+            ],
+            "fused": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0026:parent",
+              "sotaysinhvienk64_S0037:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0152:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0030:parent"
+            ],
+            "reranked": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0015:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "sotaysinhvienk64_S0042:parent"
+          ]
+        },
+        {
+          "query": "Theo Điều 4, khi số người đăng ký vượt khả năng tiếp nhận, sinh viên được xét theo thứ tự nào?",
+          "seconds": 1.716202700001304,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.04628789999696892,
+            "sparse": 0.00414249999448657,
+            "fusion": 7.46000005165115e-05,
+            "rerank": 1.6655718000110937
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0012:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0027:parent"
+            ],
+            "sparse": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0007:parent"
+            ],
+            "fused": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0003:parent"
+            ],
+            "reranked": [
+              "QD2506_S0012:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0012:parent"
+          ]
+        },
+        {
+          "query": "Điều 4 có liệt kê sinh viên hộ nghèo, cận nghèo trong đối tượng ưu tiên vào ở nội trú không?",
+          "seconds": 0.9743458000011742,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.057674499999848194,
+            "sparse": 0.004668699999456294,
+            "fusion": 7.829999958630651e-05,
+            "rerank": 0.9118332999933045
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0012:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0039:parent"
+            ],
+            "sparse": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent"
+            ],
+            "fused": [
+              "QD2506_S0012:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0038:parent"
+            ],
+            "reranked": [
+              "QD2506_S0012:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0012:parent"
+          ]
+        },
+        {
+          "query": "Khoản 11 Điều 7 quy định thế nào về nuôi động vật trong phòng KTX?",
+          "seconds": 1.6755010999913793,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            }
+          },
+          "timings": {
+            "dense": 0.041959599999245256,
+            "sparse": 0.0032374000002164394,
+            "fusion": 6.78999931551516e-05,
+            "rerank": 1.6301112000073772
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0034:parent"
+            ],
+            "sparse": [
+              "QD2506_S0016:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0037:parent"
+            ],
+            "fused": [
+              "QD2506_S0016:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0024:parent"
+            ],
+            "reranked": [
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0021:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0016:parent"
+          ]
+        },
+        {
+          "query": "Tìm quy định tại Điều 7 về việc tự ý chuyển chỗ ở hoặc đưa người khác vào phòng ở ký túc xá.",
+          "seconds": 1.689829599999939,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.05106909999449272,
+            "sparse": 0.0037721999979112297,
+            "fusion": 7.219999679364264e-05,
+            "rerank": 1.6347860000096262
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0016:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0013:parent"
+            ],
+            "sparse": [
+              "QD2506_S0016:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0024:parent"
+            ],
+            "fused": [
+              "QD2506_S0016:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0012:parent"
+            ],
+            "reranked": [
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0016:parent"
+          ]
+        },
+        {
+          "query": "Theo Điều 9, hoàn thành thủ tục trả phòng rồi thì sinh viên có bao nhiêu ngày để rời ký túc xá?",
+          "seconds": 1.7048260000010487,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.058946899996954016,
+            "sparse": 0.003222200000891462,
+            "fusion": 7.219999679364264e-05,
+            "rerank": 1.6423760000034235
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0024:parent"
+            ],
+            "sparse": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0031:parent"
+            ],
+            "fused": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0006:parent"
+            ],
+            "reranked": [
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0019:parent"
+          ]
+        },
+        {
+          "query": "Điều 9 có yêu cầu ký lại hợp đồng nội trú khi đã trả phòng và muốn quay lại ở không?",
+          "seconds": 1.7033245999919018,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.06102439999813214,
+            "sparse": 0.004264899995177984,
+            "fusion": 6.390000635292381e-05,
+            "rerank": 1.6377866999973776
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0012:parent"
+            ],
+            "sparse": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0039:parent"
+            ],
+            "fused": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0026:parent"
+            ],
+            "reranked": [
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0019:parent"
+          ]
+        },
+        {
+          "query": "Khoản 2 Điều 10 quy định sau 24h muốn tiếp tục học thì dùng đèn gì?",
+          "seconds": 1.6745197999989614,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.05748649999441113,
+            "sparse": 0.0031950000120559707,
+            "fusion": 4.739999712910503e-05,
+            "rerank": 1.6136183999915374
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0020:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0001:parent"
+            ],
+            "sparse": [
+              "QD2506_S0020:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0034:parent"
+            ],
+            "fused": [
+              "QD2506_S0020:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0039:parent"
+            ],
+            "reranked": [
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0038:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0020:parent"
+          ]
+        },
+        {
+          "query": "Theo Điều 10, trước khi ra khỏi phòng sinh viên phải kiểm tra những gì?",
+          "seconds": 1.6789042000018526,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.05672569999296684,
+            "sparse": 0.0035237999982200563,
+            "fusion": 6.70000008540228e-05,
+            "rerank": 1.6185030000051484
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0027:parent"
+            ],
+            "sparse": [
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0040:parent"
+            ],
+            "fused": [
+              "QD2506_S0020:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0025:parent"
+            ],
+            "reranked": [
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0020:parent"
+          ]
+        },
+        {
+          "query": "Khoản 2 Điều 12 có cấm sử dụng bếp từ, nồi cơm điện trong phòng ở không?",
+          "seconds": 1.6591155000060098,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03443679999327287,
+            "sparse": 0.001741500003845431,
+            "fusion": 3.2500000088475645e-05,
+            "rerank": 1.6228124999906868
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0024:parent"
+            ],
+            "sparse": [
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0019:parent"
+            ],
+            "fused": [
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0014:parent"
+            ],
+            "reranked": [
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0022:parent"
+          ]
+        },
+        {
+          "query": "Điều 12 hướng dẫn xử lý khi phát hiện cháy trong ký túc xá như thế nào?",
+          "seconds": 1.660067100005108,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.04034069999761414,
+            "sparse": 0.0017150000057881698,
+            "fusion": 4.030000127386302e-05,
+            "rerank": 1.6178275999991456
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0022:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0016:parent"
+            ],
+            "sparse": [
+              "QD2506_S0022:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0019:parent"
+            ],
+            "fused": [
+              "QD2506_S0022:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0026:parent"
+            ],
+            "reranked": [
+              "QD2506_S0022:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0039:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0022:parent"
+          ]
+        },
+        {
+          "query": "Theo khoản 2 Điều 14, chậm thanh toán tiền điện nước thì KTX xử lý ra sao?",
+          "seconds": 1.6672710999991978,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.059116600008565,
+            "sparse": 0.003216099998098798,
+            "fusion": 6.750000466126949e-05,
+            "rerank": 1.6047256999881938
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0024:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0039:parent"
+            ],
+            "sparse": [
+              "QD2506_S0024:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0015:parent"
+            ],
+            "fused": [
+              "QD2506_S0024:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0037:parent"
+            ],
+            "reranked": [
+              "QD2506_S0024:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0027:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0024:parent"
+          ]
+        },
+        {
+          "query": "Điều 14 yêu cầu báo ai khi tài sản hoặc thiết bị trong ký túc xá gặp sự cố?",
+          "seconds": 1.7627483999967808,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.0592987000127323,
+            "sparse": 0.0031654999911552295,
+            "fusion": 6.630001007579267e-05,
+            "rerank": 1.7000807999866083
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0024:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0011:parent"
+            ],
+            "sparse": [
+              "QD2506_S0024:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0037:parent"
+            ],
+            "fused": [
+              "QD2506_S0024:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0038:parent"
+            ],
+            "reranked": [
+              "QD2506_S0024:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0022:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0024:parent"
+          ]
+        }
+      ],
+      "alias": "bge",
+      "build_seconds": 27.900963199994294,
+      "child_count": 398,
+      "parent_count": 201
+    },
+    {
+      "model_id": "{\"max_tokens\": 512, \"model\": \"intfloat/multilingual-e5-base\", \"normalize\": true, \"overflow\": \"window\", \"overlap_chars\": 80, \"passage_prefix\": \"passage: \", \"preprocessing\": \"none\", \"query_prefix\": \"query: \", \"revision\": \"d128750597153bb5987e10b1c3493a34e5a4502a\"}",
+      "query_count": 18,
+      "corpus_sha256": "5e4184a95f8d4e2f44ba9a842fa981e2f2d13a0dd4c66d6f80a2d91382da6819",
+      "metric_unit": "distinct parents within retrieved child candidates",
+      "k": 6,
+      "branch_k": 30,
+      "fusion_k": 30,
+      "mean_query_seconds": 1.9163498833343813,
+      "mean_stage_seconds": {
+        "dense": 0.04334291666519777,
+        "sparse": 0.003686411109002721,
+        "fusion": 8.24500012741838e-05,
+        "rerank": 1.8690719666661204
+      },
+      "metrics": {
+        "dense": {
+          "recall": 1.0,
+          "mrr": 0.7685185185185186,
+          "ndcg": 0.8286949041666779
+        },
+        "sparse": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "fused": {
+          "recall": 1.0,
+          "mrr": 0.9444444444444444,
+          "ndcg": 0.9589921948412731
+        },
+        "reranked": {
+          "recall": 1.0,
+          "mrr": 0.9722222222222222,
+          "ndcg": 0.9794960974206366
+        }
+      },
+      "queries": [
+        {
+          "query": "Điều 15 của Quy chế nội trú quy định hoạt động hội họp phải kết thúc lúc nào?",
+          "seconds": 1.628796399993007,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.036226099997293204,
+            "sparse": 0.003480699990177527,
+            "fusion": 7.090000144671649e-05,
+            "rerank": 1.5889116000034846
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0025:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0016:parent"
+            ],
+            "sparse": [
+              "QD2506_S0025:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0020:parent"
+            ],
+            "fused": [
+              "QD2506_S0025:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0014:parent"
+            ],
+            "reranked": [
+              "QD2506_S0025:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0041:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0025:parent"
+          ]
+        },
+        {
+          "query": "Muốn tổ chức sinh hoạt câu lạc bộ trong ký túc xá thì phải xin phép ai?",
+          "seconds": 1.7177679999877,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.04154809999454301,
+            "sparse": 0.0037012999964645132,
+            "fusion": 0.00013040000339969993,
+            "rerank": 1.6722668000002159
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0041:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0020:parent"
+            ],
+            "sparse": [
+              "QD2506_S0025:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0039:parent"
+            ],
+            "fused": [
+              "QD2506_S0025:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0014:parent"
+            ],
+            "reranked": [
+              "QD2506_S0025:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0009:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0025:parent"
+          ]
+        },
+        {
+          "query": "Khi đến nhận phòng ký túc xá sinh viên phải mang theo giấy tờ gì?",
+          "seconds": 1.6979272000025958,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.0336743999941973,
+            "sparse": 0.0032728999940445647,
+            "fusion": 4.640000406652689e-05,
+            "rerank": 1.660803599996143
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0012:parent"
+            ],
+            "sparse": [
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0041:parent"
+            ],
+            "fused": [
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0014:parent"
+            ],
+            "reranked": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0018:parent"
+          ]
+        },
+        {
+          "query": "Tôi không ở nội trú nữa, cần làm gì để trả phòng và nhận lại tiền thế chân tài sản?",
+          "seconds": 1.7571924999938346,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.04267640000034589,
+            "sparse": 0.0037502999912248924,
+            "fusion": 7.249999907799065e-05,
+            "rerank": 1.71057500000461
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0013:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0017:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0032:parent"
+            ],
+            "sparse": [
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0020:parent"
+            ],
+            "fused": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0013:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0023:parent"
+            ],
+            "reranked": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0027:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0018:parent"
+          ]
+        },
+        {
+          "query": "Có chứng chỉ B1 thì có được miễn học ngoại ngữ không?",
+          "seconds": 4.131106300003012,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03967440000269562,
+            "sparse": 0.005576900002779439,
+            "fusion": 9.879999561235309e-05,
+            "rerank": 4.085596500008251
+          },
+          "parent_rankings": {
+            "dense": [
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0158:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0063:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0009:parent",
+              "sotaysinhvienk64_S0065:parent",
+              "sotaysinhvienk64_S0152:parent",
+              "sotaysinhvienk64_S0084:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0095:parent",
+              "sotaysinhvienk64_S0060:parent",
+              "sotaysinhvienk64_S0100:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0073:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0128:parent",
+              "sotaysinhvienk64_S0130:parent",
+              "sotaysinhvienk64_S0050:parent",
+              "sotaysinhvienk64_S0118:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0058:parent",
+              "sotaysinhvienk64_S0082:parent"
+            ],
+            "sparse": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0035:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0021:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0060:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0095:parent",
+              "sotaysinhvienk64_S0073:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0026:parent",
+              "sotaysinhvienk64_S0093:parent",
+              "sotaysinhvienk64_S0118:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0113:parent",
+              "sotaysinhvienk64_S0082:parent",
+              "sotaysinhvienk64_S0050:parent",
+              "sotaysinhvienk64_S0130:parent",
+              "sotaysinhvienk64_S0029:parent"
+            ],
+            "fused": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0060:parent",
+              "sotaysinhvienk64_S0095:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0073:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0118:parent",
+              "sotaysinhvienk64_S0050:parent",
+              "sotaysinhvienk64_S0130:parent",
+              "sotaysinhvienk64_S0082:parent",
+              "sotaysinhvienk64_S0158:parent",
+              "sotaysinhvienk64_S0063:parent",
+              "sotaysinhvienk64_S0035:parent",
+              "sotaysinhvienk64_S0009:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0021:parent",
+              "sotaysinhvienk64_S0065:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0152:parent",
+              "sotaysinhvienk64_S0084:parent",
+              "sotaysinhvienk64_S0031:parent"
+            ],
+            "reranked": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0046:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "sotaysinhvienk64_S0042:parent"
+          ]
+        },
+        {
+          "query": "Chuẩn đầu ra ngoại ngữ khi tốt nghiệp tương đương bậc mấy khung châu Âu?",
+          "seconds": 4.155144900010782,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.043082100004539825,
+            "sparse": 0.0043375999957788736,
+            "fusion": 8.840000373311341e-05,
+            "rerank": 4.10751609998988
+          },
+          "parent_rankings": {
+            "dense": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0152:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0060:parent",
+              "sotaysinhvienk64_S0158:parent",
+              "sotaysinhvienk64_S0084:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0100:parent",
+              "sotaysinhvienk64_S0009:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0065:parent",
+              "sotaysinhvienk64_S0026:parent",
+              "sotaysinhvienk64_S0058:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0128:parent",
+              "sotaysinhvienk64_S0063:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0037:parent"
+            ],
+            "sparse": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0037:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0030:parent",
+              "sotaysinhvienk64_S0156:parent",
+              "sotaysinhvienk64_S0117:parent",
+              "sotaysinhvienk64_S0022:parent",
+              "sotaysinhvienk64_S0026:parent"
+            ],
+            "fused": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0152:parent",
+              "sotaysinhvienk64_S0060:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0158:parent",
+              "sotaysinhvienk64_S0084:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0100:parent",
+              "sotaysinhvienk64_S0037:parent",
+              "sotaysinhvienk64_S0009:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0030:parent"
+            ],
+            "reranked": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0015:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "sotaysinhvienk64_S0042:parent"
+          ]
+        },
+        {
+          "query": "Theo Điều 4, khi số người đăng ký vượt khả năng tiếp nhận, sinh viên được xét theo thứ tự nào?",
+          "seconds": 1.6271562999900198,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.036903100000927225,
+            "sparse": 0.004336799989687279,
+            "fusion": 7.620001269970089e-05,
+            "rerank": 1.5857390999881318
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0011:parent"
+            ],
+            "sparse": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0007:parent"
+            ],
+            "fused": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0027:parent"
+            ],
+            "reranked": [
+              "QD2506_S0012:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0012:parent"
+          ]
+        },
+        {
+          "query": "Điều 4 có liệt kê sinh viên hộ nghèo, cận nghèo trong đối tượng ưu tiên vào ở nội trú không?",
+          "seconds": 0.8873569999996107,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03652509998937603,
+            "sparse": 0.0039416000072378665,
+            "fusion": 6.78999931551516e-05,
+            "rerank": 0.8467079999973066
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0012:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0024:parent"
+            ],
+            "sparse": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent"
+            ],
+            "fused": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0007:parent"
+            ],
+            "reranked": [
+              "QD2506_S0012:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0012:parent"
+          ]
+        },
+        {
+          "query": "Khoản 11 Điều 7 quy định thế nào về nuôi động vật trong phòng KTX?",
+          "seconds": 1.699305899994215,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            }
+          },
+          "timings": {
+            "dense": 0.03973769998992793,
+            "sparse": 0.0034958000032929704,
+            "fusion": 5.2100003813393414e-05,
+            "rerank": 1.6559001999994507
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0024:parent"
+            ],
+            "sparse": [
+              "QD2506_S0016:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0037:parent"
+            ],
+            "fused": [
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0027:parent"
+            ],
+            "reranked": [
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0021:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0016:parent"
+          ]
+        },
+        {
+          "query": "Tìm quy định tại Điều 7 về việc tự ý chuyển chỗ ở hoặc đưa người khác vào phòng ở ký túc xá.",
+          "seconds": 1.6319269000086933,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.0422897000098601,
+            "sparse": 0.004557499996735714,
+            "fusion": 9.109999518841505e-05,
+            "rerank": 1.5848288999986835
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0008:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0017:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0004:parent"
+            ],
+            "sparse": [
+              "QD2506_S0016:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0024:parent"
+            ],
+            "fused": [
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0008:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0017:parent"
+            ],
+            "reranked": [
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0016:parent"
+          ]
+        },
+        {
+          "query": "Theo Điều 9, hoàn thành thủ tục trả phòng rồi thì sinh viên có bao nhiêu ngày để rời ký túc xá?",
+          "seconds": 1.6614705000101821,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.04917030000069644,
+            "sparse": 0.0033636000007390976,
+            "fusion": 6.340000254567713e-05,
+            "rerank": 1.6085500000044703
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0028:parent"
+            ],
+            "sparse": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0031:parent"
+            ],
+            "fused": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0039:parent"
+            ],
+            "reranked": [
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0019:parent"
+          ]
+        },
+        {
+          "query": "Điều 9 có yêu cầu ký lại hợp đồng nội trú khi đã trả phòng và muốn quay lại ở không?",
+          "seconds": 1.729630100002396,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.054303700002492405,
+            "sparse": 0.003653199994005263,
+            "fusion": 8.230000094044954e-05,
+            "rerank": 1.6714057000062894
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0026:parent"
+            ],
+            "sparse": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0039:parent"
+            ],
+            "fused": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0012:parent"
+            ],
+            "reranked": [
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0019:parent"
+          ]
+        },
+        {
+          "query": "Khoản 2 Điều 10 quy định sau 24h muốn tiếp tục học thì dùng đèn gì?",
+          "seconds": 1.6312090999999782,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03498820000095293,
+            "sparse": 0.0018573999986983836,
+            "fusion": 3.919999289792031e-05,
+            "rerank": 1.5942144000000553
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0035:parent"
+            ],
+            "sparse": [
+              "QD2506_S0020:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0034:parent"
+            ],
+            "fused": [
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0037:parent"
+            ],
+            "reranked": [
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0038:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0020:parent"
+          ]
+        },
+        {
+          "query": "Theo Điều 10, trước khi ra khỏi phòng sinh viên phải kiểm tra những gì?",
+          "seconds": 1.7069189000030747,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.06716229999437928,
+            "sparse": 0.0034008999937213957,
+            "fusion": 8.280000474769622e-05,
+            "rerank": 1.6361790999944787
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0014:parent"
+            ],
+            "sparse": [
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0040:parent"
+            ],
+            "fused": [
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0025:parent"
+            ],
+            "reranked": [
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0020:parent"
+          ]
+        },
+        {
+          "query": "Khoản 2 Điều 12 có cấm sử dụng bếp từ, nồi cơm điện trong phòng ở không?",
+          "seconds": 1.6701155000046128,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.0341789000085555,
+            "sparse": 0.003123400005279109,
+            "fusion": 6.139998731669039e-05,
+            "rerank": 1.6324677000084193
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0022:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0021:parent"
+            ],
+            "sparse": [
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0019:parent"
+            ],
+            "fused": [
+              "QD2506_S0022:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0014:parent"
+            ],
+            "reranked": [
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0022:parent"
+          ]
+        },
+        {
+          "query": "Điều 12 hướng dẫn xử lý khi phát hiện cháy trong ký túc xá như thế nào?",
+          "seconds": 1.7152398000034736,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.044573399994987994,
+            "sparse": 0.0021413999929791316,
+            "fusion": 6.44000101601705e-05,
+            "rerank": 1.6683281000005081
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0041:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0033:parent"
+            ],
+            "sparse": [
+              "QD2506_S0022:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0019:parent"
+            ],
+            "fused": [
+              "QD2506_S0022:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0003:parent"
+            ],
+            "reranked": [
+              "QD2506_S0022:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0039:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0022:parent"
+          ]
+        },
+        {
+          "query": "Theo khoản 2 Điều 14, chậm thanh toán tiền điện nước thì KTX xử lý ra sao?",
+          "seconds": 1.690763100006734,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 0.3333333333333333,
+              "ndcg": 0.5
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.042632500000763685,
+            "sparse": 0.0040213000029325485,
+            "fusion": 0.00025320000713691115,
+            "rerank": 1.643399299995508
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0021:parent"
+            ],
+            "sparse": [
+              "QD2506_S0024:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0015:parent"
+            ],
+            "fused": [
+              "QD2506_S0018:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0020:parent"
+            ],
+            "reranked": [
+              "QD2506_S0024:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0027:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0024:parent"
+          ]
+        },
+        {
+          "query": "Điều 14 yêu cầu báo ai khi tài sản hoặc thiết bị trong ký túc xá gặp sự cố?",
+          "seconds": 1.7552695000049425,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.06082609998702537,
+            "sparse": 0.004342800006270409,
+            "fusion": 4.270000499673188e-05,
+            "rerank": 1.6899052999942796
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0041:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0031:parent"
+            ],
+            "sparse": [
+              "QD2506_S0024:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0037:parent"
+            ],
+            "fused": [
+              "QD2506_S0024:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0023:parent"
+            ],
+            "reranked": [
+              "QD2506_S0024:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0022:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0024:parent"
+          ]
+        }
+      ],
+      "alias": "e5",
+      "build_seconds": 11.658829000007245,
+      "child_count": 398,
+      "parent_count": 201
+    },
+    {
+      "model_id": "{\"max_tokens\": 256, \"model\": \"dangvantuan/vietnamese-embedding\", \"normalize\": true, \"overflow\": \"window\", \"overlap_chars\": 80, \"passage_prefix\": \"\", \"preprocessing\": \"pyvi\", \"query_prefix\": \"\", \"revision\": \"4ab46e46ba5902328ba0742e489e75f787932f2b\"}",
+      "query_count": 18,
+      "corpus_sha256": "5e4184a95f8d4e2f44ba9a842fa981e2f2d13a0dd4c66d6f80a2d91382da6819",
+      "metric_unit": "distinct parents within retrieved child candidates",
+      "k": 6,
+      "branch_k": 30,
+      "fusion_k": 30,
+      "mean_query_seconds": 1.5123832666674086,
+      "mean_stage_seconds": {
+        "dense": 0.038027194444213014,
+        "sparse": 0.0035897333323696833,
+        "fusion": 9.420555498864915e-05,
+        "rerank": 1.4705512277772261
+      },
+      "metrics": {
+        "dense": {
+          "recall": 1.0,
+          "mrr": 0.9444444444444444,
+          "ndcg": 0.9589921948412731
+        },
+        "sparse": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "fused": {
+          "recall": 1.0,
+          "mrr": 0.9722222222222222,
+          "ndcg": 0.9794960974206366
+        },
+        "reranked": {
+          "recall": 1.0,
+          "mrr": 0.9722222222222222,
+          "ndcg": 0.9794960974206366
+        }
+      },
+      "queries": [
+        {
+          "query": "Điều 15 của Quy chế nội trú quy định hoạt động hội họp phải kết thúc lúc nào?",
+          "seconds": 0.7952954999927897,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03915989999950398,
+            "sparse": 0.004107999993721023,
+            "fusion": 6.320000102277845e-05,
+            "rerank": 0.7518600000039442
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0025:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0017:parent",
+              "QD2506_S0006:parent"
+            ],
+            "sparse": [
+              "QD2506_S0025:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0020:parent"
+            ],
+            "fused": [
+              "QD2506_S0025:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0037:parent"
+            ],
+            "reranked": [
+              "QD2506_S0025:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0021:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0025:parent"
+          ]
+        },
+        {
+          "query": "Muốn tổ chức sinh hoạt câu lạc bộ trong ký túc xá thì phải xin phép ai?",
+          "seconds": 1.6715001999982633,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03529060000437312,
+            "sparse": 0.0035913000028813258,
+            "fusion": 8.149999484885484e-05,
+            "rerank": 1.6324204999982612
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0025:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0031:parent"
+            ],
+            "sparse": [
+              "QD2506_S0025:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0039:parent"
+            ],
+            "fused": [
+              "QD2506_S0025:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0016:parent"
+            ],
+            "reranked": [
+              "QD2506_S0025:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0009:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0025:parent"
+          ]
+        },
+        {
+          "query": "Khi đến nhận phòng ký túc xá sinh viên phải mang theo giấy tờ gì?",
+          "seconds": 0.9437628000014229,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03537739999592304,
+            "sparse": 0.0028886000072816387,
+            "fusion": 6.930000381544232e-05,
+            "rerank": 0.9052971999917645
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0018:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0033:parent"
+            ],
+            "sparse": [
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0041:parent"
+            ],
+            "fused": [
+              "QD2506_S0018:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0026:parent"
+            ],
+            "reranked": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0039:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0018:parent"
+          ]
+        },
+        {
+          "query": "Tôi không ở nội trú nữa, cần làm gì để trả phòng và nhận lại tiền thế chân tài sản?",
+          "seconds": 1.6641031999897677,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.024822100007440895,
+            "sparse": 0.0035605999873951077,
+            "fusion": 7.71000050008297e-05,
+            "rerank": 1.6355658999964362
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0032:parent"
+            ],
+            "sparse": [
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0020:parent"
+            ],
+            "fused": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0023:parent"
+            ],
+            "reranked": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0027:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0018:parent"
+          ]
+        },
+        {
+          "query": "Có chứng chỉ B1 thì có được miễn học ngoại ngữ không?",
+          "seconds": 1.6990671999956248,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.036804499992285855,
+            "sparse": 0.00306470000941772,
+            "fusion": 6.239999493118376e-05,
+            "rerank": 1.658969199997955
+          },
+          "parent_rankings": {
+            "dense": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0098:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0034:parent",
+              "sotaysinhvienk64_S0158:parent",
+              "sotaysinhvienk64_S0037:parent",
+              "sotaysinhvienk64_S0073:parent",
+              "sotaysinhvienk64_S0116:parent"
+            ],
+            "sparse": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0035:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0021:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0060:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0095:parent",
+              "sotaysinhvienk64_S0073:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0026:parent",
+              "sotaysinhvienk64_S0093:parent",
+              "sotaysinhvienk64_S0118:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0113:parent",
+              "sotaysinhvienk64_S0082:parent",
+              "sotaysinhvienk64_S0050:parent",
+              "sotaysinhvienk64_S0130:parent",
+              "sotaysinhvienk64_S0029:parent"
+            ],
+            "fused": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0073:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0035:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0098:parent",
+              "sotaysinhvienk64_S0021:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0060:parent",
+              "sotaysinhvienk64_S0095:parent",
+              "sotaysinhvienk64_S0034:parent",
+              "sotaysinhvienk64_S0026:parent"
+            ],
+            "reranked": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0038:parent",
+              "sotaysinhvienk64_S0046:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "sotaysinhvienk64_S0042:parent"
+          ]
+        },
+        {
+          "query": "Chuẩn đầu ra ngoại ngữ khi tốt nghiệp tương đương bậc mấy khung châu Âu?",
+          "seconds": 1.404436099997838,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.0376445000001695,
+            "sparse": 0.003463399989414029,
+            "fusion": 7.140000525396317e-05,
+            "rerank": 1.363122900002054
+          },
+          "parent_rankings": {
+            "dense": [
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0026:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0117:parent",
+              "sotaysinhvienk64_S0030:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0037:parent",
+              "sotaysinhvienk64_S0027:parent"
+            ],
+            "sparse": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0037:parent",
+              "sotaysinhvienk64_S0039:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0030:parent",
+              "sotaysinhvienk64_S0156:parent",
+              "sotaysinhvienk64_S0117:parent",
+              "sotaysinhvienk64_S0022:parent",
+              "sotaysinhvienk64_S0026:parent"
+            ],
+            "fused": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0031:parent",
+              "sotaysinhvienk64_S0015:parent",
+              "sotaysinhvienk64_S0028:parent",
+              "sotaysinhvienk64_S0117:parent",
+              "sotaysinhvienk64_S0026:parent",
+              "sotaysinhvienk64_S0037:parent",
+              "sotaysinhvienk64_S0029:parent",
+              "sotaysinhvienk64_S0116:parent",
+              "sotaysinhvienk64_S0025:parent",
+              "sotaysinhvienk64_S0030:parent",
+              "sotaysinhvienk64_S0003:parent",
+              "sotaysinhvienk64_S0039:parent"
+            ],
+            "reranked": [
+              "sotaysinhvienk64_S0042:parent",
+              "sotaysinhvienk64_S0046:parent",
+              "sotaysinhvienk64_S0043:parent",
+              "sotaysinhvienk64_S0044:parent",
+              "sotaysinhvienk64_S0045:parent",
+              "sotaysinhvienk64_S0015:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "sotaysinhvienk64_S0042:parent"
+          ]
+        },
+        {
+          "query": "Theo Điều 4, khi số người đăng ký vượt khả năng tiếp nhận, sinh viên được xét theo thứ tự nào?",
+          "seconds": 1.6494667000079062,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03613589999440592,
+            "sparse": 0.003901700009009801,
+            "fusion": 7.03999976394698e-05,
+            "rerank": 1.6092508000001544
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0004:parent",
+              "QD2506_S0008:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0027:parent"
+            ],
+            "sparse": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0007:parent"
+            ],
+            "fused": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0029:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0004:parent"
+            ],
+            "reranked": [
+              "QD2506_S0012:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0012:parent"
+          ]
+        },
+        {
+          "query": "Điều 4 có liệt kê sinh viên hộ nghèo, cận nghèo trong đối tượng ưu tiên vào ở nội trú không?",
+          "seconds": 0.7932020000007469,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.0393603999982588,
+            "sparse": 0.004155299990088679,
+            "fusion": 0.00018850000924430788,
+            "rerank": 0.7492600999976275
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0012:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0002:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0028:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0019:parent"
+            ],
+            "sparse": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent"
+            ],
+            "fused": [
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0010:parent"
+            ],
+            "reranked": [
+              "QD2506_S0012:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0012:parent"
+          ]
+        },
+        {
+          "query": "Khoản 11 Điều 7 quy định thế nào về nuôi động vật trong phòng KTX?",
+          "seconds": 1.6388345000013942,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            }
+          },
+          "timings": {
+            "dense": 0.03925899999740068,
+            "sparse": 0.003071700004511513,
+            "fusion": 6.900000153109431e-05,
+            "rerank": 1.596286699990742
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0016:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0012:parent"
+            ],
+            "sparse": [
+              "QD2506_S0016:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0037:parent"
+            ],
+            "fused": [
+              "QD2506_S0016:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0039:parent"
+            ],
+            "reranked": [
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0021:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0016:parent"
+          ]
+        },
+        {
+          "query": "Tìm quy định tại Điều 7 về việc tự ý chuyển chỗ ở hoặc đưa người khác vào phòng ở ký túc xá.",
+          "seconds": 1.700674000006984,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03590000000258442,
+            "sparse": 0.003906700003426522,
+            "fusion": 6.629999552387744e-05,
+            "rerank": 1.6607244000042556
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0026:parent"
+            ],
+            "sparse": [
+              "QD2506_S0016:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0024:parent"
+            ],
+            "fused": [
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0025:parent"
+            ],
+            "reranked": [
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0016:parent"
+          ]
+        },
+        {
+          "query": "Theo Điều 9, hoàn thành thủ tục trả phòng rồi thì sinh viên có bao nhiêu ngày để rời ký túc xá?",
+          "seconds": 1.6376640999951633,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.05389130000548903,
+            "sparse": 0.0036740999930771068,
+            "fusion": 6.679999933112413e-05,
+            "rerank": 1.5799598000012338
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0023:parent"
+            ],
+            "sparse": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0007:parent",
+              "QD2506_S0031:parent"
+            ],
+            "fused": [
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0006:parent"
+            ],
+            "reranked": [
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0019:parent"
+          ]
+        },
+        {
+          "query": "Điều 9 có yêu cầu ký lại hợp đồng nội trú khi đã trả phòng và muốn quay lại ở không?",
+          "seconds": 1.6934798000002047,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.04173569999693427,
+            "sparse": 0.006054299999959767,
+            "fusion": 9.469999349676073e-05,
+            "rerank": 1.6454788000119152
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0027:parent"
+            ],
+            "sparse": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0039:parent"
+            ],
+            "fused": [
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0024:parent"
+            ],
+            "reranked": [
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0019:parent"
+          ]
+        },
+        {
+          "query": "Khoản 2 Điều 10 quy định sau 24h muốn tiếp tục học thì dùng đèn gì?",
+          "seconds": 1.612771400003112,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.04311969999980647,
+            "sparse": 0.0021391999907791615,
+            "fusion": 3.8300000596791506e-05,
+            "rerank": 1.5673535999958403
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0020:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0001:parent"
+            ],
+            "sparse": [
+              "QD2506_S0020:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0034:parent"
+            ],
+            "fused": [
+              "QD2506_S0020:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0031:parent",
+              "QD2506_S0012:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0006:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0035:parent",
+              "QD2506_S0022:parent"
+            ],
+            "reranked": [
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0038:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0020:parent"
+          ]
+        },
+        {
+          "query": "Theo Điều 10, trước khi ra khỏi phòng sinh viên phải kiểm tra những gì?",
+          "seconds": 1.6767883000138681,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.0403443000104744,
+            "sparse": 0.0037696999934269115,
+            "fusion": 0.00014139999984763563,
+            "rerank": 1.632392700004857
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0016:parent"
+            ],
+            "sparse": [
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0040:parent"
+            ],
+            "fused": [
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0024:parent"
+            ],
+            "reranked": [
+              "QD2506_S0020:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0018:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0020:parent"
+          ]
+        },
+        {
+          "query": "Khoản 2 Điều 12 có cấm sử dụng bếp từ, nồi cơm điện trong phòng ở không?",
+          "seconds": 1.6432526999997208,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.039072900006431155,
+            "sparse": 0.0033278000046266243,
+            "fusion": 6.809999467805028e-05,
+            "rerank": 1.6007033999921987
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent"
+            ],
+            "sparse": [
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0019:parent"
+            ],
+            "fused": [
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent"
+            ],
+            "reranked": [
+              "QD2506_S0022:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0022:parent"
+          ]
+        },
+        {
+          "query": "Điều 12 hướng dẫn xử lý khi phát hiện cháy trong ký túc xá như thế nào?",
+          "seconds": 1.664191000003484,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03436580000561662,
+            "sparse": 0.0028735999949276447,
+            "fusion": 0.000337799996486865,
+            "rerank": 1.6265192999999272
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0022:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0040:parent"
+            ],
+            "sparse": [
+              "QD2506_S0022:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0019:parent"
+            ],
+            "fused": [
+              "QD2506_S0022:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0030:parent",
+              "QD2506_S0024:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0041:parent"
+            ],
+            "reranked": [
+              "QD2506_S0022:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0039:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0022:parent"
+          ]
+        },
+        {
+          "query": "Theo khoản 2 Điều 14, chậm thanh toán tiền điện nước thì KTX xử lý ra sao?",
+          "seconds": 1.6636097000009613,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.04058779998740647,
+            "sparse": 0.0035371000121813267,
+            "fusion": 5.9999991208314896e-05,
+            "rerank": 1.6193201999994926
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0024:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0014:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0020:parent"
+            ],
+            "sparse": [
+              "QD2506_S0024:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0015:parent"
+            ],
+            "fused": [
+              "QD2506_S0024:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0034:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0037:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0033:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0032:parent",
+              "QD2506_S0016:parent"
+            ],
+            "reranked": [
+              "QD2506_S0024:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0027:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0024:parent"
+          ]
+        },
+        {
+          "query": "Điều 14 yêu cầu báo ai khi tài sản hoặc thiết bị trong ký túc xá gặp sự cố?",
+          "seconds": 1.670799600004102,
+          "metrics": {
+            "dense": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "sparse": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "fused": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "reranked": {
+              "recall": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "timings": {
+            "dense": 0.03161769999132957,
+            "sparse": 0.003527399996528402,
+            "fusion": 6.9500005338341e-05,
+            "rerank": 1.6354366000014124
+          },
+          "parent_rankings": {
+            "dense": [
+              "QD2506_S0024:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0026:parent",
+              "QD2506_S0014:parent"
+            ],
+            "sparse": [
+              "QD2506_S0024:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0010:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0009:parent",
+              "QD2506_S0038:parent",
+              "QD2506_S0003:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0019:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0037:parent"
+            ],
+            "fused": [
+              "QD2506_S0024:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0016:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0027:parent",
+              "QD2506_S0015:parent",
+              "QD2506_S0018:parent",
+              "QD2506_S0025:parent",
+              "QD2506_S0020:parent",
+              "QD2506_S0022:parent",
+              "QD2506_S0011:parent",
+              "QD2506_S0023:parent",
+              "QD2506_S0039:parent",
+              "QD2506_S0036:parent",
+              "QD2506_S0010:parent"
+            ],
+            "reranked": [
+              "QD2506_S0024:parent",
+              "QD2506_S0021:parent",
+              "QD2506_S0041:parent",
+              "QD2506_S0040:parent",
+              "QD2506_S0022:parent"
+            ]
+          },
+          "relevant_parent_ids": [
+            "QD2506_S0024:parent"
+          ]
+        }
+      ],
+      "alias": "vietnamese",
+      "build_seconds": 12.15611510000599,
+      "child_count": 398,
+      "parent_count": 201
+    }
+  ]
+}

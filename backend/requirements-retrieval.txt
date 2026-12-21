@@ -1,0 +1,7 @@
+# Use Python 3.11/3.12 for the PyTorch + Vietnamese NLP dependency stack.
+qdrant-client>=1.14,<2
+torch>=2.6,<3
+sentence-transformers>=5.7,<6
+underthesea>=8.3,<9
+pyvi>=0.1.1,<1
+sentencepiece>=0.2,<1
