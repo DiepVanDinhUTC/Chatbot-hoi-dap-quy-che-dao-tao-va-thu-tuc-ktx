@@ -1,0 +1,266 @@
+{
+  "source_file": "QD2506.json",
+  "doc_number": "2506/QĐ-ĐHGTVT",
+  "issued_date": "2024-10-23",
+  "doc_title": "QUYẾT ĐỊNH Về việc ban hành Quy chế công tác sinh viên nội trú của Trường Đại học Giao thông vận tải",
+  "page_count": 14,
+  "warnings": [
+    {
+      "page": 14,
+      "message": "OCR table has no content; check the source document.",
+      "bbox": [
+        133,
+        95,
+        1113,
+        1265
+      ]
+    }
+  ],
+  "cleaning": {
+    "removed_count": 18,
+    "removed_blocks": [
+      {
+        "page": 1,
+        "label": "seal",
+        "content": "BAO\nTRƯỜNG\nGIÁO\nHỌC\nGIÁO THÔNG\nVẬN TẢI\nGIÁO\nTẢI",
+        "bbox": [
+          642,
+          1223,
+          874,
+          1440
+        ],
+        "reason": "layout_noise"
+      },
+      {
+        "page": 1,
+        "label": "text",
+        "content": "1",
+        "bbox": [
+          1062,
+          1593,
+          1077,
+          1620
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 2,
+        "label": "text",
+        "content": "2",
+        "bbox": [
+          1060,
+          1593,
+          1080,
+          1619
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 3,
+        "label": "text",
+        "content": "3",
+        "bbox": [
+          1060,
+          1593,
+          1080,
+          1621
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 4,
+        "label": "text",
+        "content": "4",
+        "bbox": [
+          1060,
+          1594,
+          1080,
+          1619
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 5,
+        "label": "text",
+        "content": "5",
+        "bbox": [
+          1060,
+          1593,
+          1080,
+          1621
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 6,
+        "label": "text",
+        "content": "6",
+        "bbox": [
+          1061,
+          1595,
+          1081,
+          1620
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 7,
+        "label": "text",
+        "content": "7",
+        "bbox": [
+          1060,
+          1593,
+          1080,
+          1619
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 8,
+        "label": "text",
+        "content": "8",
+        "bbox": [
+          1061,
+          1593,
+          1079,
+          1619
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 9,
+        "label": "text",
+        "content": "9",
+        "bbox": [
+          1060,
+          1593,
+          1079,
+          1619
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 10,
+        "label": "seal",
+        "content": "DUC\nTRUONG\nDAI HOC\nGIAO THONG\nVAN TAI\nBO TAO",
+        "bbox": [
+          656,
+          1189,
+          888,
+          1409
+        ],
+        "reason": "layout_noise"
+      },
+      {
+        "page": 10,
+        "label": "text",
+        "content": "10",
+        "bbox": [
+          1049,
+          1592,
+          1080,
+          1620
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 11,
+        "label": "text",
+        "content": "11",
+        "bbox": [
+          1048,
+          1594,
+          1077,
+          1619
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 12,
+        "label": "seal",
+        "content": "DUC\nTRUONG\nDAI HOC\nGIAO THONG\nVAN TAI\nBO\nTAO\nBAD",
+        "bbox": [
+          634,
+          541,
+          868,
+          768
+        ],
+        "reason": "layout_noise"
+      },
+      {
+        "page": 12,
+        "label": "text",
+        "content": "12",
+        "bbox": [
+          1048,
+          1593,
+          1080,
+          1620
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 13,
+        "label": "text",
+        "content": "13",
+        "bbox": [
+          1048,
+          1593,
+          1080,
+          1621
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 14,
+        "label": "seal",
+        "content": "BAO\nTAO\nTRUONG\nDAI HOC\nGIAO THONG\nVAN TAI\nBO",
+        "bbox": [
+          659,
+          1337,
+          891,
+          1561
+        ],
+        "reason": "layout_noise"
+      },
+      {
+        "page": 14,
+        "label": "text",
+        "content": "14",
+        "bbox": [
+          1049,
+          1594,
+          1080,
+          1620
+        ],
+        "reason": "page_number"
+      }
+    ]
+  },
+  "doc_type": "nội quy KTX",
+  "effective_date": "2024-10-23",
+  "status": "chưa xác minh",
+  "source_url": null,
+  "evidence": {
+    "doc_type": "Trang 1: Quy chế công tác sinh viên nội trú của Trường Đại học Giao thông vận tải.",
+    "effective_date": "Trang 1: ngày 23 tháng 10 năm 2024; Điều 2: Quyết định này có hiệu lực từ ngày ký.",
+    "status": "Chưa có nguồn xác nhận tình trạng hiện tại hoặc văn bản thay thế."
+  },
+  "effective_year": 2024,
+  "status_verified_at": null,
+  "replaced_by": null,
+  "issued_year": 2024,
+  "chapter": null,
+  "article": null,
+  "metadata_warnings": [
+    "Missing or unverified: source_url",
+    "Current legal status has not been verified"
+  ],
+  "engine": "paddleocr-json",
+  "block_count": 219,
+  "table_count": 1,
+  "markdown_file": "QD2506.md",
+  "schema_version": 3,
+  "sections_file": "QD2506.sections.json",
+  "section_count": 41
+}

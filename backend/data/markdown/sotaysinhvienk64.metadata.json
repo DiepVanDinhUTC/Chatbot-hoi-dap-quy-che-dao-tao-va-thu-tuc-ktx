@@ -1,0 +1,1047 @@
+{
+  "source_file": "sotaysinhvienk64.json",
+  "doc_number": null,
+  "issued_date": null,
+  "doc_title": "TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI",
+  "page_count": 88,
+  "warnings": [
+    {
+      "page": 86,
+      "message": "OCR table has no content; check the source document.",
+      "bbox": [
+        252,
+        347,
+        938,
+        1002
+      ]
+    }
+  ],
+  "cleaning": {
+    "removed_count": 83,
+    "removed_blocks": [
+      {
+        "page": 4,
+        "label": "text",
+        "content": "4 * STSV",
+        "bbox": [
+          251,
+          1342,
+          344,
+          1364
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 5,
+        "label": "text",
+        "content": "STSV * 5",
+        "bbox": [
+          845,
+          1341,
+          938,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 7,
+        "label": "text",
+        "content": "STSV * 7",
+        "bbox": [
+          845,
+          1341,
+          938,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 8,
+        "label": "text",
+        "content": "8 * STSV",
+        "bbox": [
+          251,
+          1341,
+          345,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 9,
+        "label": "text",
+        "content": "STSV * 9",
+        "bbox": [
+          845,
+          1340,
+          938,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 10,
+        "label": "text",
+        "content": "10 * STSV",
+        "bbox": [
+          253,
+          1340,
+          356,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 11,
+        "label": "text",
+        "content": "STSV * 11",
+        "bbox": [
+          834,
+          1341,
+          936,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 12,
+        "label": "text",
+        "content": "12 * STSV",
+        "bbox": [
+          252,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 13,
+        "label": "text",
+        "content": "STSV * 13",
+        "bbox": [
+          834,
+          1341,
+          937,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 14,
+        "label": "text",
+        "content": "14 * STSV",
+        "bbox": [
+          252,
+          1341,
+          357,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 15,
+        "label": "text",
+        "content": "STSV * 15",
+        "bbox": [
+          833,
+          1340,
+          938,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 16,
+        "label": "text",
+        "content": "16 * STSV",
+        "bbox": [
+          252,
+          1341,
+          356,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 17,
+        "label": "text",
+        "content": "STSV * 17",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 18,
+        "label": "text",
+        "content": "18 * STSV",
+        "bbox": [
+          252,
+          1340,
+          357,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 19,
+        "label": "text",
+        "content": "STSV * 19",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 20,
+        "label": "text",
+        "content": "20 * STSV",
+        "bbox": [
+          251,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 21,
+        "label": "text",
+        "content": "STSV * 21",
+        "bbox": [
+          834,
+          1341,
+          936,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 22,
+        "label": "text",
+        "content": "22 * STSV",
+        "bbox": [
+          251,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 23,
+        "label": "text",
+        "content": "STSV * 23",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 24,
+        "label": "text",
+        "content": "24 * STSV",
+        "bbox": [
+          252,
+          1341,
+          355,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 25,
+        "label": "text",
+        "content": "STSV * 25",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 26,
+        "label": "text",
+        "content": "26 * STSV",
+        "bbox": [
+          250,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 27,
+        "label": "text",
+        "content": "STSV * 27",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 28,
+        "label": "text",
+        "content": "28 * STSV",
+        "bbox": [
+          250,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 29,
+        "label": "text",
+        "content": "STSV * 29",
+        "bbox": [
+          834,
+          1341,
+          938,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 30,
+        "label": "text",
+        "content": "30 * STSV",
+        "bbox": [
+          251,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 31,
+        "label": "text",
+        "content": "STSV * 31",
+        "bbox": [
+          833,
+          1342,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 32,
+        "label": "text",
+        "content": "32 * STSV",
+        "bbox": [
+          251,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 33,
+        "label": "text",
+        "content": "STSV * 33",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 34,
+        "label": "text",
+        "content": "34 * STSV",
+        "bbox": [
+          251,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 35,
+        "label": "text",
+        "content": "STSV * 35",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 36,
+        "label": "text",
+        "content": "36 * STSV",
+        "bbox": [
+          250,
+          1341,
+          357,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 37,
+        "label": "text",
+        "content": "STSV * 37",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 38,
+        "label": "text",
+        "content": "38 * STSV",
+        "bbox": [
+          251,
+          1342,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 39,
+        "label": "text",
+        "content": "STSV * 39",
+        "bbox": [
+          833,
+          1341,
+          938,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 40,
+        "label": "text",
+        "content": "40 * STSV",
+        "bbox": [
+          250,
+          1341,
+          357,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 41,
+        "label": "text",
+        "content": "STSV * 41",
+        "bbox": [
+          834,
+          1341,
+          936,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 42,
+        "label": "text",
+        "content": "42 * STSV",
+        "bbox": [
+          250,
+          1341,
+          357,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 43,
+        "label": "text",
+        "content": "STSV * 43",
+        "bbox": [
+          834,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 44,
+        "label": "text",
+        "content": "44 * STSV",
+        "bbox": [
+          250,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 45,
+        "label": "text",
+        "content": "STSV * 45",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 46,
+        "label": "text",
+        "content": "46 * STSV",
+        "bbox": [
+          250,
+          1341,
+          356,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 47,
+        "label": "text",
+        "content": "STSV * 47",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 48,
+        "label": "text",
+        "content": "48 * STSV",
+        "bbox": [
+          250,
+          1342,
+          357,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 49,
+        "label": "text",
+        "content": "STSV * 49",
+        "bbox": [
+          834,
+          1341,
+          938,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 50,
+        "label": "text",
+        "content": "50 * STSV",
+        "bbox": [
+          251,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 51,
+        "label": "text",
+        "content": "STSV * 51",
+        "bbox": [
+          833,
+          1341,
+          936,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 52,
+        "label": "text",
+        "content": "52 * STSV",
+        "bbox": [
+          250,
+          1341,
+          357,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 53,
+        "label": "text",
+        "content": "STSV * 53",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 54,
+        "label": "text",
+        "content": "54 * STSV",
+        "bbox": [
+          250,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 55,
+        "label": "text",
+        "content": "STSV * 55",
+        "bbox": [
+          834,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 56,
+        "label": "text",
+        "content": "56 * STSV",
+        "bbox": [
+          252,
+          1341,
+          356,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 57,
+        "label": "text",
+        "content": "STSV * 57",
+        "bbox": [
+          834,
+          1342,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 58,
+        "label": "text",
+        "content": "58 * STSV",
+        "bbox": [
+          251,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 59,
+        "label": "text",
+        "content": "STSV * 59",
+        "bbox": [
+          834,
+          1341,
+          938,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 60,
+        "label": "text",
+        "content": "60 * STSV",
+        "bbox": [
+          251,
+          1342,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 61,
+        "label": "text",
+        "content": "STSV * 61",
+        "bbox": [
+          834,
+          1341,
+          936,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 62,
+        "label": "text",
+        "content": "62 * STSV",
+        "bbox": [
+          251,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 63,
+        "label": "text",
+        "content": "STSV * 63",
+        "bbox": [
+          834,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 64,
+        "label": "text",
+        "content": "64 * STSV",
+        "bbox": [
+          252,
+          1340,
+          356,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 65,
+        "label": "text",
+        "content": "STSV * 65",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 66,
+        "label": "text",
+        "content": "66 * STSV",
+        "bbox": [
+          251,
+          1341,
+          356,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 67,
+        "label": "text",
+        "content": "STSV * 67",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 68,
+        "label": "text",
+        "content": "68 * STSV",
+        "bbox": [
+          251,
+          1341,
+          355,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 69,
+        "label": "text",
+        "content": "STSV * 69",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 70,
+        "label": "text",
+        "content": "70 * STSV",
+        "bbox": [
+          252,
+          1341,
+          355,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 71,
+        "label": "text",
+        "content": "STSV * 71",
+        "bbox": [
+          834,
+          1341,
+          936,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 72,
+        "label": "text",
+        "content": "72 * STSV",
+        "bbox": [
+          251,
+          1341,
+          356,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 73,
+        "label": "text",
+        "content": "STSV * 73",
+        "bbox": [
+          832,
+          1341,
+          938,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 75,
+        "label": "text",
+        "content": "STSV * 75",
+        "bbox": [
+          833,
+          1341,
+          938,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 76,
+        "label": "text",
+        "content": "76 * STSV",
+        "bbox": [
+          251,
+          1340,
+          357,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 77,
+        "label": "text",
+        "content": "STSV * 77",
+        "bbox": [
+          832,
+          1341,
+          939,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 78,
+        "label": "text",
+        "content": "78 * STSV",
+        "bbox": [
+          254,
+          1342,
+          353,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 79,
+        "label": "text",
+        "content": "STSV * 79",
+        "bbox": [
+          832,
+          1341,
+          939,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 80,
+        "label": "text",
+        "content": "80 * STSV",
+        "bbox": [
+          252,
+          1341,
+          355,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 81,
+        "label": "text",
+        "content": "STSV * 81",
+        "bbox": [
+          833,
+          1340,
+          937,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 82,
+        "label": "text",
+        "content": "82 * STSV",
+        "bbox": [
+          251,
+          1341,
+          355,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 83,
+        "label": "text",
+        "content": "STSV * 83",
+        "bbox": [
+          835,
+          1342,
+          936,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 84,
+        "label": "text",
+        "content": "84 * STSV",
+        "bbox": [
+          250,
+          1341,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 85,
+        "label": "text",
+        "content": "STSV * 85",
+        "bbox": [
+          834,
+          1341,
+          937,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 86,
+        "label": "text",
+        "content": "86 * STSV",
+        "bbox": [
+          252,
+          1341,
+          355,
+          1365
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 87,
+        "label": "text",
+        "content": "STSV * 87",
+        "bbox": [
+          833,
+          1341,
+          937,
+          1366
+        ],
+        "reason": "page_number"
+      },
+      {
+        "page": 88,
+        "label": "text",
+        "content": "88 * STSV",
+        "bbox": [
+          251,
+          1342,
+          356,
+          1365
+        ],
+        "reason": "page_number"
+      }
+    ]
+  },
+  "doc_type": null,
+  "effective_year": null,
+  "status": "chưa xác minh",
+  "source_url": null,
+  "evidence": {
+    "doc_type": "Sổ tay tổng hợp nhiều loại nội dung; cần phân loại và xác minh từng văn bản thành phần.",
+    "effective_year": "Bìa ghi HÀ NỘI - 2023. Đây là năm xuất bản, không chứng minh năm hiệu lực của các quy định bên trong."
+  },
+  "effective_date": null,
+  "status_verified_at": null,
+  "replaced_by": null,
+  "issued_year": null,
+  "chapter": null,
+  "article": null,
+  "metadata_warnings": [
+    "Missing or unverified: doc_type",
+    "Missing or unverified: effective_year",
+    "Missing or unverified: source_url",
+    "Current legal status has not been verified"
+  ],
+  "engine": "paddleocr-json",
+  "block_count": 1015,
+  "table_count": 12,
+  "markdown_file": "sotaysinhvienk64.md",
+  "schema_version": 3,
+  "sections_file": "sotaysinhvienk64.sections.json",
+  "section_count": 160
+}
