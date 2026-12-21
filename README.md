@@ -1,5 +1,18 @@
 # Chatbot-hoi-dap-quy-che-dao-tao-va-thu-tuc-ktx
 
+Giai đoạn 2 — chia chunk theo Chương → Điều → Khoản và chuẩn bị chỉ mục:
+
+```powershell
+python -X utf8 backend/app/services/ingestion/build_index.py
+```
+
+Đầu vào là `.sections.json` của bước chuyển đổi; đầu ra tại
+`backend/data/chunks/structured/` gồm parent toàn Điều, child từng Khoản và bảng HTML
+nguyên vẹn. Có bộ máy tìm kiếm vector trả về parent, lưu/tải chỉ mục và lọc metadata.
+Vector thực được tạo khi cấu hình `--embedder` và `--model-id`;
+lệnh mặc định chỉ xuất chunks và đầu vào embedding.
+Xem [hướng dẫn chunking và indexing](backend/app/services/ingestion/README.md#giai-đoạn-2-chunking-và-indexing).
+
 Chuyển PaddleOCR JSON, PDF/PDF scan và DOCX sang Markdown:
 
 ```powershell

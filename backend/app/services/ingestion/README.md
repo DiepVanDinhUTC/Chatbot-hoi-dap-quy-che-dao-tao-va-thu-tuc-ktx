@@ -1,5 +1,103 @@
 # Chuyển tài liệu sang Markdown
 
+## Giai đoạn 2: chunking và indexing
+
+Chạy sau bước chuyển đổi, từ thư mục gốc dự án:
+
+```powershell
+python -X utf8 backend/app/services/ingestion/convert.py
+python -X utf8 backend/app/services/ingestion/build_index.py
+```
+
+Có thể truyền một file `.sections.json`, một thư mục hoặc nhiều đầu vào;
+`--output-dir` chọn nơi xuất. Mặc định đọc `backend/data/markdown/` và xuất
+`backend/data/chunks/structured/`. Không cần cài thêm thư viện cho bước chia chunk.
+
+### Chiến lược bảo toàn nội dung
+
+- **Parent:** toàn bộ section của một Điều, giữ nguyên nội dung, bảng và metadata
+  Chương/Điều. Dùng `section_id:parent` thay vì số Điều làm khóa, vì số Điều có thể
+  lặp giữa quyết định ban hành, quy chế kèm theo và các phần của sổ tay.
+- **Child:** từng Khoản theo dấu `### 1.`, `### 1)`, `### Khoản 1`, hoặc các dòng
+  tương ứng ở đầu dòng. Giữ các Điểm a/b/c và phần tiếp diễn cùng Khoản. Phần dẫn
+  của Điều được giữ thành child riêng; Điều không chia Khoản được giữ nguyên.
+- **Ngoài Điều:** lời dẫn, phụ lục và các phần khác được giữ làm parent/child theo
+  section, không tự gán số Điều hoặc Khoản. Chương được lưu trong metadata và thêm
+  vào `embedding_text` cùng tiêu đề tài liệu/Điều để tăng ngữ cảnh tìm kiếm.
+- **Bảng:** giữ toàn bộ HTML, bao gồm `rowspan`/`colspan`, trong child chứa nó.
+  Đồng thời tạo child loại `table` liên kết cùng parent để tìm trực tiếp bảng.
+  Không cắt theo hàng, không diễn giải lại mức phạt và không cần LLM tóm tắt.
+  Các dấu Khoản bên trong bảng không tạo ranh giới chunk. Không tự ghép bảng qua trang.
+- **Chunk dài:** `--large-chunk-chars` (mặc định 12000) chỉ tạo cảnh báo; không cắt
+  Khoản hoặc bảng. Đây là số ký tự, không phải giới hạn token. Adapter embedding
+  phải kiểm tra token và báo lỗi khi vượt giới hạn model, tránh tự cắt ngầm đầu vào.
+
+`start_char`/`end_char` là vị trí ký tự Python trong nguyên văn parent, giúp đối chiếu
+chính xác nội dung child. `pages` kế thừa toàn khoảng trang của section,
+`page_precision=section`; chưa khẳng định trang chính xác của từng Khoản.
+Chất lượng phân cấp phụ thuộc OCR/`.sections.json` đầu vào; không tái dựng Điều
+bị OCR bỏ sót. Markup bảng không đóng hoặc số Khoản không tăng được gắn cảnh báo để kiểm tra.
+
+### File đầu ra
+
+| File | Nội dung |
+| --- | --- |
+| `<tên>.chunks.json` | `parents`, `children`, cảnh báo chia chunk, `source_warnings`, `metadata_warnings` |
+| `<tên>.embedding-inputs.jsonl` | Mỗi dòng có `id`, `parent_id`, `text`, `kind`, `metadata`; chỉ chứa đầu vào embedding của child |
+| `vector-index.json` | Chỉ tạo khi có adapter embedding: vectors, model ID/cấu hình, dimension và snapshot parent/child |
+
+Chạy lại cập nhật các file cùng tên; ID phụ thuộc cấu trúc section và thứ tự child.
+Khi dữ liệu, cách chunk hoặc model thay đổi, cần tạo lại vector index. Chạy chỉ chia
+chunk không cập nhật một `vector-index.json` đã có; file index là snapshot độc lập.
+Cảnh báo bảng OCR rỗng ở trang 14 của QD2506 và trang 86 của sổ tay được chuyển tiếp;
+không tạo nội dung bảng giả cho các vị trí đó.
+
+### Tạo embedding và truy xuất Small-to-Big
+
+[`ParentChildIndex`](indexing.py) nhận callable `embed(list[str]) -> list[list[float]]`,
+để dùng model local hoặc dịch vụ embedding do dự án chọn. Hiện chưa cấu hình model,
+không có vector ngữ nghĩa thực trong đầu ra mặc định. Adapter chịu trách nhiệm giới hạn
+token, xác thực dịch vụ và cấu hình encoding thống nhất giữa tài liệu/câu hỏi.
+
+Ví dụ khi đã có module `my_embedding.py` cung cấp hàm `embed` được cấu hình:
+
+```powershell
+python -X utf8 backend/app/services/ingestion/build_index.py --embedder my_embedding:embed --model-id "model-name@revision:input-config" --batch-size 32
+```
+
+API Python tương đương để tích hợp vào backend:
+
+```python
+from backend.app.services.ingestion.indexing import ParentChildIndex
+from my_embedding import embed  # Adapter do dự án cấu hình, không có sẵn trong repo.
+
+index = ParentChildIndex.load("backend/data/chunks/structured/vector-index.json")
+hits = index.search(
+    "Sinh viên vi phạm nội quy ký túc xá bị xử lý thế nào?",
+    embed,
+    model_id="model-name@revision:input-config",
+    top_k=3,
+    filters={"doc_type": "nội quy KTX"},
+)
+context = "\n\n".join(hit["parent"]["content"] for hit in hits)
+```
+
+Index chỉ embedding child. Tìm kiếm cosine áp dụng bộ lọc metadata **trước xếp hạng**,
+gom kết quả theo parent, lấy điểm child cao nhất làm điểm parent. `top_k` là số parent
+khác nhau; mỗi kết quả có `matches` để truy vết Khoản/bảng. Đưa nguyên `parent.content`
+vào LLM để giữ các điều kiện, ngoại lệ và mức xử lý liên quan trong cùng Điều.
+`min_score` tùy chọn cần được hiệu chỉnh theo model/dữ liệu; chưa có ngưỡng chất lượng
+ngữ nghĩa mặc định được đánh giá. Caller quản lý ngân sách ngữ cảnh bằng số parent,
+không cắt ngầm nội dung Điều khi tạo prompt.
+
+Index kiểm tra dimension, vector hữu hạn/khác không, khóa liên kết và model ID.
+Đây là tìm kiếm chính xác O(số child × dimension), đủ cho tập dữ liệu hiện tại;
+chưa dùng ANN/vector database hay triển khai endpoint chatbot.
+Metadata về hiệu lực được kế thừa, không tự xác nhận quy định còn hiệu lực.
+
+Kiểm thử cơ chế indexing sử dụng vector xác định để kiểm chứng xếp hạng, loại trùng,
+lọc, liên kết và lưu/tải; chưa đánh giá độ chính xác truy xuất bằng model thật.
+
 ## Giai đoạn 3: làm sạch và metadata
 
 Lệnh chuyển đổi bên dưới đồng thời chạy làm sạch và gắn metadata. Chạy lại để cập nhật
@@ -62,7 +160,7 @@ gắn nhãn vẫn cần đối chiếu bản scan; bước này không xử lý 
 Pipeline tiền xử lý có một điểm chạy duy nhất là `convert.py`.
 Dùng `.sections.json` làm đầu vào cho bước chia chunk/embedding tiếp theo;
 file này giữ cả nội dung ngoài Điều và metadata từng Phần. Bước tiền xử lý
-hiện tại chưa chia child chunk theo Khoản hoặc tạo embedding.
+được nối với `build_index.py` để chia child theo Khoản; tạo embedding khi cấu hình adapter.
 
 ## Chạy với dữ liệu hiện có
 
