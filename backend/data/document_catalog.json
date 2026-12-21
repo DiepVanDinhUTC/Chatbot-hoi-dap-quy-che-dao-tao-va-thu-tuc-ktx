@@ -1,0 +1,26 @@
+{
+  "QD2506.json": {
+    "doc_type": "nội quy KTX",
+    "effective_date": "2024-10-23",
+    "status": "chưa xác minh",
+    "source_url": null,
+    "evidence": {
+      "doc_type": "Trang 1: Quy chế công tác sinh viên nội trú của Trường Đại học Giao thông vận tải.",
+      "effective_date": "Trang 1: ngày 23 tháng 10 năm 2024; Điều 2: Quyết định này có hiệu lực từ ngày ký.",
+      "status": "Chưa có nguồn xác nhận tình trạng hiện tại hoặc văn bản thay thế."
+    }
+  },
+  "sotaysinhvienk64.json": {
+    "section_types": {
+      "PHẦN 2.1. QUY CHẾ ĐÀO TẠO ĐẠI HỌC": "quy chế đào tạo"
+    },
+    "doc_type": null,
+    "effective_year": null,
+    "status": "chưa xác minh",
+    "source_url": null,
+    "evidence": {
+      "doc_type": "Sổ tay tổng hợp nhiều loại nội dung; cần phân loại và xác minh từng văn bản thành phần.",
+      "effective_year": "Bìa ghi HÀ NỘI - 2023. Đây là năm xuất bản, không chứng minh năm hiệu lực của các quy định bên trong."
+    }
+  }
+}
