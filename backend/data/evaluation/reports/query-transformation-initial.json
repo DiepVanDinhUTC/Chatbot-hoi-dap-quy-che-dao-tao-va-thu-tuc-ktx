@@ -1,0 +1,198 @@
+{
+  "started_at": "2026-12-22T02:34:01.164465+00:00",
+  "model": "qwen2.5-3b-instruct-q4_k_m",
+  "base_url": "http://127.0.0.1:8081/v1",
+  "timeout": 90,
+  "prompt_sha256": "3e2b877dff90d4e68056c73b29593f007b0ecc37d48969bd8d28c2c743f7e695",
+  "dataset": "query-transform-dev.jsonl",
+  "dataset_sha256": "892787ed17376eb4ed729bc7757a943204504ae1f1c76ad7d7a3c5ec6f84fcfe",
+  "planning": [
+    {
+      "id": "mixed-debt",
+      "query": "Em nợ 4 tc thì có bị đuổi học với mất phòng KTX không?",
+      "success": false,
+      "error_type": "ValueError",
+      "seconds": 13.270437099999981
+    },
+    {
+      "id": "mixed-dismissal",
+      "query": "Nếu em bị buộc thôi học thì kết quả đã tích lũy có được bảo lưu và tiền phòng KTX còn lại có được hoàn không?",
+      "success": false,
+      "error_type": "ValueError",
+      "seconds": 3.1701898999745026
+    },
+    {
+      "id": "mixed-registration",
+      "query": "Mỗi kỳ phải đăng ký tối thiểu bao nhiêu tc, còn lúc nhận phòng KTX phải mang giấy tờ gì?",
+      "success": false,
+      "error_type": "ValueError",
+      "seconds": 1.9560007999825757
+    },
+    {
+      "id": "credit-abbreviation",
+      "query": "Trong 1 học kỳ chính em phải đăng ký ít nhất bao nhiêu tc?",
+      "success": false,
+      "error_type": "ValueError",
+      "seconds": 2.112317399994936
+    },
+    {
+      "id": "curriculum-abbreviation",
+      "query": "Thời gian tối đa hoàn thành ctđt là bao lâu?",
+      "success": false,
+      "error_type": "ValueError",
+      "seconds": 0.927700600004755
+    },
+    {
+      "id": "dorm-return",
+      "query": "Trả phòng KTX xong thì có mấy ngày để chuyển đồ ra ngoài?",
+      "success": true,
+      "plan": {
+        "original_query": "Trả phòng KTX xong thì có mấy ngày để chuyển đồ ra ngoài?",
+        "rewritten_query": "số ngày để chuyển đồ ra khỏi ký túc xá sau khi trả phòng",
+        "subqueries": [
+          {
+            "question": "số ngày để chuyển đồ ra khỏi ký túc xá sau khi trả phòng",
+            "intent": "dormitory",
+            "expansions": [
+              "số ngày để chuyển đồ ra khỏi ký túc xá sau khi trả phòng"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 0.9229290999937803
+    },
+    {
+      "id": "negation",
+      "query": "Ở KTX có được nuôi động vật trong phòng không?",
+      "success": false,
+      "error_type": "ValueError",
+      "seconds": 0.8316458000044804
+    },
+    {
+      "id": "metadata-gap-b1",
+      "query": "Có B1 rồi thì em có được miễn học ngoại ngữ không?",
+      "success": false,
+      "error_type": "ValueError",
+      "seconds": 0.8688065000169445
+    },
+    {
+      "id": "same-domain-multiple",
+      "query": "Nhận phòng KTX cần giấy tờ gì và khi trả phòng làm thế nào để lấy lại tiền cọc?",
+      "success": true,
+      "plan": {
+        "original_query": "Nhận phòng KTX cần giấy tờ gì và khi trả phòng làm thế nào để lấy lại tiền cọc?",
+        "rewritten_query": "Nhận phòng ký túc xá cần giấy tờ gì và khi trả phòng làm thế nào để lấy lại tiền cọc?",
+        "subqueries": [
+          {
+            "question": "Khi trả phòng làm thế nào để lấy lại tiền cọc",
+            "intent": "dormitory",
+            "expansions": [
+              "hướng dẫn lấy lại tiền cọc khi trả phòng ký túc xá"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": false,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 1.456961100018816
+    },
+    {
+      "id": "unknown-weather",
+      "query": "Ngày mai trời có mưa không?",
+      "success": false,
+      "error_type": "ValueError",
+      "seconds": 1.158953800011659
+    },
+    {
+      "id": "unknown-ambiguous",
+      "query": "Em bị phạt thì sao?",
+      "success": false,
+      "error_type": "ValueError",
+      "seconds": 0.633390100003453
+    },
+    {
+      "id": "explicit-reference",
+      "query": "Điều 15 nội quy KTX quy định hội họp phải kết thúc lúc mấy giờ?",
+      "success": true,
+      "plan": {
+        "original_query": "Điều 15 nội quy KTX quy định hội họp phải kết thúc lúc mấy giờ?",
+        "rewritten_query": "Điều 15 nội quy ký túc xá quy định hội họp phải kết thúc lúc mấy giờ?",
+        "subqueries": [
+          {
+            "question": "Hội họp trong ký túc xá phải kết thúc lúc mấy giờ?",
+            "intent": "dormitory",
+            "expansions": [
+              "kết thúc lúc mấy giờ"
+            ]
+          },
+          {
+            "question": "Khi nào hội họp trong ký túc xá phải kết thúc?",
+            "intent": "dormitory",
+            "expansions": [
+              "kết thúc lúc mấy giờ"
+            ]
+          },
+          {
+            "question": "Điều 15 nội quy ký túc xá quy định hội họp kết thúc lúc bao nhiêu giờ?",
+            "intent": "dormitory",
+            "expansions": [
+              "kết thúc lúc mấy giờ"
+            ]
+          },
+          {
+            "question": "Ký túc xá quy định hội họp phải kết thúc lúc mấy giờ?",
+            "intent": "dormitory",
+            "expansions": [
+              "kết thúc lúc mấy giờ"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": false,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 2.259215400001267
+    }
+  ],
+  "notes": [
+    "Development set; labels are not independently reviewed.",
+    "Automated checks do not establish semantic equivalence or answer accuracy."
+  ],
+  "installation": {
+    "runtime_release": "b13578",
+    "runtime_asset": "llama-b13578-bin-win-vulkan-x64.zip",
+    "runtime_sha256": "a7d0cd70095bb3253125d0c29a4db8f0424cb94f7171de1521ec4b314519e5a0",
+    "model_repository": "bartowski/Qwen2.5-3B-Instruct-GGUF",
+    "model_revision": "f302c64a2269a69fb27b2f9473b362f5bb8e78d8",
+    "model_file": "Qwen2.5-3B-Instruct-Q4_K_M.gguf",
+    "model_sha256": "9c9f56a391a3abbd5b89d0245bf6106081bcc3173119d4229235dd9d23253f94"
+  },
+  "planning_summary": {
+    "count": 12,
+    "valid_plans": 3,
+    "valid_plan_rate": 0.25,
+    "mean_seconds": 2.4640456333339293,
+    "intent_match_rate": 1.0,
+    "intent_match_count": 3,
+    "decomposition_match_rate": 0.3333333333333333,
+    "decomposition_match_count": 3,
+    "shared_conditions_preserved_rate": null,
+    "shared_conditions_preserved_count": 0
+  }
+}

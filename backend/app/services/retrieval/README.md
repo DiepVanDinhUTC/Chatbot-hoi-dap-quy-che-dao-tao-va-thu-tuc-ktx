@@ -1,5 +1,8 @@
 # Giai đoạn 3: Hybrid Retrieval
 
+Đã có [Giai đoạn 4: Query Transformation](QUERY_TRANSFORMATION.md): LLM viết lại,
+tách ý, định tuyến metadata và truy xuất song song. Bật bằng `--query-transform llm`.
+
 Pipeline dùng `*.chunks.json` từ giai đoạn 2: encode child → Qdrant cosine và
 BM25 → RRF Top 30 → CrossEncoder Top 6. Không cần chạy lại OCR/chunking.
 Hai nhánh lọc metadata **trước khi xếp hạng**. Kết quả có chunk, metadata,

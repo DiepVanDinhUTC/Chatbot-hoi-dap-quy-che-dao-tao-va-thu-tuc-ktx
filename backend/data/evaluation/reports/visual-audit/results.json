@@ -1,0 +1,647 @@
+{
+  "date": "2026-12-22T02:40:37.991896+00:00",
+  "live_cases": [
+    {
+      "id": "mixed-debt",
+      "mode": "off",
+      "seconds": 5.631285999988904,
+      "parent_ids": [
+        "QD2506_S0041:parent",
+        "sotaysinhvienk64_S0158:parent",
+        "QD2506_S0018:parent",
+        "QD2506_S0019:parent",
+        "QD2506_S0016:parent"
+      ],
+      "recall": 0.5,
+      "transformation": null,
+      "result_count": 6
+    },
+    {
+      "id": "mixed-debt",
+      "mode": "llm",
+      "seconds": 4.390670199994929,
+      "parent_ids": [
+        "sotaysinhvienk64_S0027:parent",
+        "QD2506_S0041:parent",
+        "sotaysinhvienk64_S0026:parent",
+        "QD2506_S0018:parent",
+        "QD2506_S0011:parent"
+      ],
+      "recall": 1.0,
+      "transformation": {
+        "original_query": "Em nợ 4 tc thì có bị đuổi học với mất phòng KTX không?",
+        "rewritten_query": "Nợ 4 tín chỉ có bị đuổi học với mất phòng ký túc xá không?",
+        "subqueries": [
+          {
+            "question": "Nợ 4 tín chỉ có bị đuổi học không?",
+            "intent": "education",
+            "expansions": [
+              "bị đuổi học với mất phòng ký túc xá"
+            ],
+            "filters": {
+              "doc_type": "quy chế đào tạo"
+            },
+            "search_query": "Nợ 4 tín chỉ có bị đuổi học không? bị đuổi học với mất phòng ký túc xá",
+            "result_count": 30
+          },
+          {
+            "question": "Nợ 4 tín chỉ có mất phòng ký túc xá không?",
+            "intent": "dormitory",
+            "expansions": [
+              "bị đuổi học với mất phòng ký túc xá"
+            ],
+            "filters": {
+              "doc_type": "nội quy KTX"
+            },
+            "search_query": "Nợ 4 tín chỉ có mất phòng ký túc xá không? bị đuổi học với mất phòng ký túc xá",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "mixed-dismissal",
+      "mode": "off",
+      "seconds": 3.4908010000071954,
+      "parent_ids": [
+        "QD2506_S0018:parent",
+        "sotaysinhvienk64_S0027:parent",
+        "QD2506_S0041:parent",
+        "sotaysinhvienk64_S0158:parent"
+      ],
+      "recall": 1.0,
+      "transformation": null,
+      "result_count": 6
+    },
+    {
+      "id": "mixed-dismissal",
+      "mode": "llm",
+      "seconds": 4.690254899993306,
+      "parent_ids": [
+        "sotaysinhvienk64_S0027:parent",
+        "QD2506_S0018:parent",
+        "sotaysinhvienk64_S0034:parent",
+        "QD2506_S0019:parent",
+        "QD2506_S0041:parent"
+      ],
+      "recall": 1.0,
+      "transformation": {
+        "original_query": "Nếu em bị buộc thôi học thì kết quả đã tích lũy có được bảo lưu và tiền phòng KTX còn lại có được hoàn không?",
+        "rewritten_query": "Nếu em bị buộc thôi học thì kết quả đã tích lũy có được bảo lưu và tiền phòng ký túc xá còn lại có được hoàn không?",
+        "subqueries": [
+          {
+            "question": "Kết quả đã tích lũy có được bảo lưu khi bị buộc thôi học?",
+            "intent": "education",
+            "expansions": [
+              "bảo lưu học tập"
+            ],
+            "filters": {
+              "doc_type": "quy chế đào tạo"
+            },
+            "search_query": "Kết quả đã tích lũy có được bảo lưu khi bị buộc thôi học? bảo lưu học tập",
+            "result_count": 30
+          },
+          {
+            "question": "Tiền phòng ký túc xá còn lại có được hoàn khi bị buộc thôi học?",
+            "intent": "dormitory",
+            "expansions": [
+              "hoàn lại tiền phòng"
+            ],
+            "filters": {
+              "doc_type": "nội quy KTX"
+            },
+            "search_query": "Tiền phòng ký túc xá còn lại có được hoàn khi bị buộc thôi học? hoàn lại tiền phòng",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "mixed-registration",
+      "mode": "off",
+      "seconds": 4.239322500012349,
+      "parent_ids": [
+        "QD2506_S0018:parent",
+        "sotaysinhvienk64_S0158:parent",
+        "sotaysinhvienk64_S0124:parent",
+        "sotaysinhvienk64_S0128:parent",
+        "QD2506_S0041:parent"
+      ],
+      "recall": 0.5,
+      "transformation": null,
+      "result_count": 6
+    },
+    {
+      "id": "mixed-registration",
+      "mode": "llm",
+      "seconds": 2.177438200014876,
+      "parent_ids": [
+        "sotaysinhvienk64_S0021:parent",
+        "sotaysinhvienk64_S0027:parent",
+        "sotaysinhvienk64_S0022:parent",
+        "sotaysinhvienk64_S0028:parent",
+        "sotaysinhvienk64_S0029:parent"
+      ],
+      "recall": 0.5,
+      "transformation": {
+        "original_query": "Mỗi kỳ phải đăng ký tối thiểu bao nhiêu tc, còn lúc nhận phòng KTX phải mang giấy tờ gì?",
+        "rewritten_query": "Đăng ký tối thiểu bao nhiêu tín chỉ mỗi kỳ?",
+        "subqueries": [
+          {
+            "question": "Mỗi kỳ phải đăng ký tối thiểu bao nhiêu tín chỉ?",
+            "intent": "education",
+            "expansions": [
+              "tín chỉ tối thiểu"
+            ],
+            "filters": {
+              "doc_type": "quy chế đào tạo"
+            },
+            "search_query": "Mỗi kỳ phải đăng ký tối thiểu bao nhiêu tín chỉ? tín chỉ tối thiểu",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "credit-abbreviation",
+      "mode": "off",
+      "seconds": 4.25057159998687,
+      "parent_ids": [
+        "sotaysinhvienk64_S0021:parent",
+        "sotaysinhvienk64_S0027:parent",
+        "sotaysinhvienk64_S0084:parent"
+      ],
+      "recall": 1.0,
+      "transformation": null,
+      "result_count": 6
+    },
+    {
+      "id": "credit-abbreviation",
+      "mode": "llm",
+      "seconds": 2.471224799985066,
+      "parent_ids": [
+        "sotaysinhvienk64_S0021:parent",
+        "sotaysinhvienk64_S0027:parent",
+        "sotaysinhvienk64_S0022:parent"
+      ],
+      "recall": 1.0,
+      "transformation": {
+        "original_query": "Trong 1 học kỳ chính em phải đăng ký ít nhất bao nhiêu tc?",
+        "rewritten_query": "Trong 1 học kỳ chính em phải đăng ký ít nhất bao nhiêu tín chỉ?",
+        "subqueries": [
+          {
+            "question": "Trong 1 học kỳ chính em phải đăng ký ít nhất bao nhiêu tín chỉ?",
+            "intent": "education",
+            "expansions": [
+              "tín chỉ cần đăng ký trong 1 học kỳ chính"
+            ],
+            "filters": {
+              "doc_type": "quy chế đào tạo"
+            },
+            "search_query": "Trong 1 học kỳ chính em phải đăng ký ít nhất bao nhiêu tín chỉ? tín chỉ cần đăng ký trong 1 học kỳ chính",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "curriculum-abbreviation",
+      "mode": "off",
+      "seconds": 3.9599588999990374,
+      "parent_ids": [
+        "sotaysinhvienk64_S0015:parent",
+        "sotaysinhvienk64_S0100:parent",
+        "sotaysinhvienk64_S0031:parent",
+        "sotaysinhvienk64_S0158:parent",
+        "sotaysinhvienk64_S0097:parent",
+        "QD2506_S0019:parent"
+      ],
+      "recall": 1.0,
+      "transformation": null,
+      "result_count": 6
+    },
+    {
+      "id": "curriculum-abbreviation",
+      "mode": "llm",
+      "seconds": 2.2287446999980602,
+      "parent_ids": [
+        "sotaysinhvienk64_S0015:parent",
+        "sotaysinhvienk64_S0035:parent",
+        "sotaysinhvienk64_S0037:parent"
+      ],
+      "recall": 1.0,
+      "transformation": {
+        "original_query": "Thời gian tối đa hoàn thành ctđt là bao lâu?",
+        "rewritten_query": "Thời gian tối đa hoàn thành chương trình đào tạo là bao lâu?",
+        "subqueries": [
+          {
+            "question": "Thời gian tối đa hoàn thành chương trình đào tạo là bao lâu?",
+            "intent": "education",
+            "expansions": [
+              "thời gian tối đa hoàn thành chương trình đào tạo"
+            ],
+            "filters": {
+              "doc_type": "quy chế đào tạo"
+            },
+            "search_query": "Thời gian tối đa hoàn thành chương trình đào tạo là bao lâu? thời gian tối đa hoàn thành chương trình đào tạo",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "dorm-return",
+      "mode": "off",
+      "seconds": 2.6470015000086278,
+      "parent_ids": [
+        "QD2506_S0019:parent",
+        "QD2506_S0041:parent",
+        "QD2506_S0015:parent",
+        "QD2506_S0018:parent",
+        "sotaysinhvienk64_S0158:parent"
+      ],
+      "recall": 1.0,
+      "transformation": null,
+      "result_count": 6
+    },
+    {
+      "id": "dorm-return",
+      "mode": "llm",
+      "seconds": 2.670809899980668,
+      "parent_ids": [
+        "QD2506_S0019:parent",
+        "QD2506_S0041:parent",
+        "QD2506_S0015:parent",
+        "QD2506_S0018:parent"
+      ],
+      "recall": 1.0,
+      "transformation": {
+        "original_query": "Trả phòng KTX xong thì có mấy ngày để chuyển đồ ra ngoài?",
+        "rewritten_query": "Sau khi trả phòng ký túc xá thì có mấy ngày để chuyển đồ ra ngoài?",
+        "subqueries": [
+          {
+            "question": "Sau khi trả phòng ký túc xá thì có mấy ngày để chuyển đồ ra ngoài?",
+            "intent": "dormitory",
+            "expansions": [
+              "hạn chót chuyển đồ sau khi trả phòng ký túc xá"
+            ],
+            "filters": {
+              "doc_type": "nội quy KTX"
+            },
+            "search_query": "Sau khi trả phòng ký túc xá thì có mấy ngày để chuyển đồ ra ngoài? hạn chót chuyển đồ sau khi trả phòng ký túc xá",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "negation",
+      "mode": "off",
+      "seconds": 1.7586769000045024,
+      "parent_ids": [
+        "QD2506_S0038:parent",
+        "QD2506_S0041:parent",
+        "QD2506_S0016:parent",
+        "sotaysinhvienk64_S0128:parent",
+        "QD2506_S0039:parent"
+      ],
+      "recall": 1.0,
+      "transformation": null,
+      "result_count": 6
+    },
+    {
+      "id": "negation",
+      "mode": "llm",
+      "seconds": 2.4659544000169262,
+      "parent_ids": [
+        "QD2506_S0041:parent",
+        "QD2506_S0038:parent",
+        "QD2506_S0016:parent",
+        "QD2506_S0039:parent"
+      ],
+      "recall": 1.0,
+      "transformation": {
+        "original_query": "Ở KTX có được nuôi động vật trong phòng không?",
+        "rewritten_query": "Ở ký túc xá có được nuôi động vật trong phòng không?",
+        "subqueries": [
+          {
+            "question": "Ở ký túc xá có được nuôi động vật trong phòng không?",
+            "intent": "dormitory",
+            "expansions": [
+              "nuôi",
+              "động vật"
+            ],
+            "filters": {
+              "doc_type": "nội quy KTX"
+            },
+            "search_query": "Ở ký túc xá có được nuôi động vật trong phòng không? nuôi động vật",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "metadata-gap-b1",
+      "mode": "off",
+      "seconds": 4.282497500011232,
+      "parent_ids": [
+        "sotaysinhvienk64_S0042:parent",
+        "sotaysinhvienk64_S0015:parent",
+        "sotaysinhvienk64_S0043:parent",
+        "sotaysinhvienk64_S0045:parent",
+        "sotaysinhvienk64_S0038:parent",
+        "sotaysinhvienk64_S0158:parent"
+      ],
+      "recall": 1.0,
+      "transformation": null,
+      "result_count": 6
+    },
+    {
+      "id": "metadata-gap-b1",
+      "mode": "llm",
+      "seconds": 2.485116299998481,
+      "parent_ids": [
+        "sotaysinhvienk64_S0015:parent",
+        "sotaysinhvienk64_S0038:parent",
+        "sotaysinhvienk64_S0025:parent",
+        "sotaysinhvienk64_S0035:parent",
+        "sotaysinhvienk64_S0026:parent"
+      ],
+      "recall": 0.0,
+      "transformation": {
+        "original_query": "Có B1 rồi thì em có được miễn học ngoại ngữ không?",
+        "rewritten_query": "Có B1 rồi thì em có được miễn học ngoại ngữ không?",
+        "subqueries": [
+          {
+            "question": "Có B1 rồi thì em có được miễn học ngoại ngữ không?",
+            "intent": "education",
+            "expansions": [
+              "b1 với từ đồng nghĩa"
+            ],
+            "filters": {
+              "doc_type": "quy chế đào tạo"
+            },
+            "search_query": "Có B1 rồi thì em có được miễn học ngoại ngữ không? b1 với từ đồng nghĩa",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "same-domain-multiple",
+      "mode": "off",
+      "seconds": 3.079833999974653,
+      "parent_ids": [
+        "QD2506_S0018:parent",
+        "sotaysinhvienk64_S0124:parent",
+        "sotaysinhvienk64_S0127:parent",
+        "QD2506_S0041:parent",
+        "sotaysinhvienk64_S0158:parent"
+      ],
+      "recall": 1.0,
+      "transformation": null,
+      "result_count": 6
+    },
+    {
+      "id": "same-domain-multiple",
+      "mode": "llm",
+      "seconds": 5.363069499988342,
+      "parent_ids": [
+        "QD2506_S0018:parent",
+        "QD2506_S0011:parent",
+        "QD2506_S0019:parent",
+        "QD2506_S0009:parent"
+      ],
+      "recall": 1.0,
+      "transformation": {
+        "original_query": "Nhận phòng KTX cần giấy tờ gì và khi trả phòng làm thế nào để lấy lại tiền cọc?",
+        "rewritten_query": "Nhận phòng ký túc xá cần giấy tờ gì và khi trả phòng làm thế nào để lấy lại tiền cọc?",
+        "subqueries": [
+          {
+            "question": "Nhận phòng ký túc xá cần giấy tờ gì?",
+            "intent": "dormitory",
+            "expansions": [
+              "giấy tờ cần thiết để nhận phòng ký túc xá",
+              "thông tin cần có để nhận phòng ký túc xá"
+            ],
+            "filters": {
+              "doc_type": "nội quy KTX"
+            },
+            "search_query": "Nhận phòng ký túc xá cần giấy tờ gì? giấy tờ cần thiết để nhận phòng ký túc xá thông tin cần có để nhận phòng ký túc xá",
+            "result_count": 30
+          },
+          {
+            "question": "Khi trả phòng làm thế nào để lấy lại tiền cọc?",
+            "intent": "dormitory",
+            "expansions": [
+              "thao tác khi trả phòng để lấy lại tiền cọc",
+              "quy trình lấy lại tiền cọc khi trả phòng"
+            ],
+            "filters": {
+              "doc_type": "nội quy KTX"
+            },
+            "search_query": "Khi trả phòng làm thế nào để lấy lại tiền cọc? thao tác khi trả phòng để lấy lại tiền cọc quy trình lấy lại tiền cọc khi trả phòng",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "unknown-weather",
+      "mode": "llm",
+      "seconds": 5.237285800016252,
+      "parent_ids": [
+        "sotaysinhvienk64_S0152:parent",
+        "sotaysinhvienk64_S0100:parent",
+        "sotaysinhvienk64_S0158:parent",
+        "sotaysinhvienk64_S0009:parent"
+      ],
+      "recall": null,
+      "transformation": {
+        "original_query": "Ngày mai trời có mưa không?",
+        "rewritten_query": "Ngày mai trời có mưa không?",
+        "subqueries": [
+          {
+            "question": "Ngày mai trời có mưa không?",
+            "intent": "unknown",
+            "expansions": [
+              "ngày mai có mưa không"
+            ],
+            "filters": {},
+            "search_query": "Ngày mai trời có mưa không? ngày mai có mưa không",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "unknown-ambiguous",
+      "mode": "llm",
+      "seconds": 4.341147900006035,
+      "parent_ids": [
+        "sotaysinhvienk64_S0025:parent",
+        "sotaysinhvienk64_S0027:parent",
+        "sotaysinhvienk64_S0039:parent",
+        "sotaysinhvienk64_S0034:parent",
+        "sotaysinhvienk64_S0031:parent"
+      ],
+      "recall": null,
+      "transformation": {
+        "original_query": "Em bị phạt thì sao?",
+        "rewritten_query": "em bị phạt thì sao",
+        "subqueries": [
+          {
+            "question": "em bị phạt thì sao",
+            "intent": "education",
+            "expansions": [
+              "bị đuổi học",
+              "bị mất phòng ký túc xá"
+            ],
+            "filters": {
+              "doc_type": "quy chế đào tạo"
+            },
+            "search_query": "em bị phạt thì sao bị đuổi học bị mất phòng ký túc xá",
+            "result_count": 30
+          },
+          {
+            "question": "nếu em bị phạt thì sao",
+            "intent": "education",
+            "expansions": [
+              "bị đuổi học",
+              "bị mất phòng ký túc xá"
+            ],
+            "filters": {
+              "doc_type": "quy chế đào tạo"
+            },
+            "search_query": "nếu em bị phạt thì sao bị đuổi học bị mất phòng ký túc xá",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    },
+    {
+      "id": "explicit-reference",
+      "mode": "off",
+      "seconds": 2.6716908999951556,
+      "parent_ids": [
+        "QD2506_S0025:parent",
+        "QD2506_S0037:parent",
+        "QD2506_S0021:parent",
+        "QD2506_S0041:parent"
+      ],
+      "recall": 1.0,
+      "transformation": null,
+      "result_count": 6
+    },
+    {
+      "id": "explicit-reference",
+      "mode": "llm",
+      "seconds": 2.9488677000044845,
+      "parent_ids": [
+        "QD2506_S0025:parent",
+        "QD2506_S0037:parent",
+        "QD2506_S0009:parent"
+      ],
+      "recall": 1.0,
+      "transformation": {
+        "original_query": "Điều 15 nội quy KTX quy định hội họp phải kết thúc lúc mấy giờ?",
+        "rewritten_query": "Điều 15 nội quy ký túc xá quy định hội họp phải kết thúc lúc mấy giờ?",
+        "subqueries": [
+          {
+            "question": "điều 15 nội quy ký túc xá quy định hội họp phải kết thúc lúc mấy giờ",
+            "intent": "dormitory",
+            "expansions": [
+              "điều 15 nội quy ký túc xá quy định hội họp phải kết thúc lúc mấy giờ"
+            ],
+            "filters": {
+              "doc_type": "nội quy KTX"
+            },
+            "search_query": "điều 15 nội quy ký túc xá quy định hội họp phải kết thúc lúc mấy giờ điều 15 nội quy ký túc xá quy định hội họp phải kết thúc lúc mấy giờ",
+            "result_count": 30
+          }
+        ],
+        "mode": "llm",
+        "warnings": [
+          "Some document statuses are unverified or replaced; recency is not proof of current legal validity."
+        ]
+      },
+      "result_count": 6
+    }
+  ],
+  "browser_errors": [],
+  "checks": {
+    "example_fills_query": true,
+    "parent_expander": true,
+    "mobile_no_horizontal_overflow": true,
+    "simulated_error_recovery": true,
+    "blank_query_rejected": true,
+    "cross_origin_rejected": true
+  },
+  "retrieval_summary": {
+    "off": {
+      "count": 10,
+      "mean_parent_recall_at_6": 0.9,
+      "mean_seconds": 3.6011640799988527
+    },
+    "llm": {
+      "count": 10,
+      "mean_parent_recall_at_6": 0.85,
+      "mean_seconds": 3.189215059997514
+    }
+  }
+}

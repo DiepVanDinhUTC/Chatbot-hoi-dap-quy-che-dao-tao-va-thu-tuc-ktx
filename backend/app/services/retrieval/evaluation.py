@@ -42,6 +42,8 @@ def evaluate(retriever, cases, *, branch_k=30, fusion_k=30, top_k=6, progress=No
         row = {"query": case["query"], "seconds": elapsed, "metrics": {},
                "timings": result["timings"], "parent_rankings": {},
                "relevant_parent_ids": case["relevant_parent_ids"]}
+        if "transformation" in result:
+            row["transformation"] = result["transformation"]
         for stage in stages:
             hits = result["results"] if stage == "reranked" else result[stage]
             parents = [retriever.children[h["id"]]["parent_id"] for h in hits]

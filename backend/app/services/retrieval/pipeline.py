@@ -2,6 +2,7 @@
 
 import math
 import time
+from threading import Lock
 
 from .sparse import BM25Index, validate_filters
 
@@ -31,6 +32,8 @@ class HybridRetriever:
         self.children = {c["id"]: c for c in store.children}
         self.parents = {p["id"]: p for p in store.parents}
         self.sparse = BM25Index(store.children, tokenizer)
+        # Parallel subqueries share model instances; serialize GPU/model access.
+        self._embedding_lock, self._reranker_lock = Lock(), Lock()
 
     def search(self, query, *, filters=None, branch_k=30, fusion_k=30, top_k=6, rrf_k=60):
         if not query.strip():
@@ -39,7 +42,8 @@ class HybridRetriever:
             raise ValueError("Require 0 < top_k <= fusion_k <= branch_k")
         filters = validate_filters(filters)
         started = time.perf_counter()
-        vectors = self.embedder.encode_queries([query])
+        with self._embedding_lock:
+            vectors = self.embedder.encode_queries([query])
         if len(vectors) != 1:
             raise ValueError("Expected one query vector")
         dense = self.store.search(vectors[0], branch_k, filters)
@@ -48,7 +52,8 @@ class HybridRetriever:
         sparse_end = time.perf_counter()
         fused = reciprocal_rank_fusion({"dense": dense, "sparse": sparse}, fusion_k, rrf_k)
         fused_end = time.perf_counter()
-        scores = list(self.reranker.score(query, [self.children[h["id"]]["embedding_text"] for h in fused])) if fused else []
+        with self._reranker_lock:
+            scores = list(self.reranker.score(query, [self.children[h["id"]]["embedding_text"] for h in fused])) if fused else []
         reranked_end = time.perf_counter()
         if len(scores) != len(fused) or any(not math.isfinite(float(s)) for s in scores):
             raise ValueError("Reranker must return one finite score per candidate")

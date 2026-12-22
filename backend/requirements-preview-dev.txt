@@ -1,0 +1,2 @@
+# Optional: browser regression tests and screenshots for the local preview.
+playwright>=1.66,<2

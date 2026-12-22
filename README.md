@@ -1,5 +1,13 @@
 # Chatbot-hoi-dap-quy-che-dao-tao-va-thu-tuc-ktx
 
+Đã có [giao diện ReactJS + Vite](frontend/README.md): chạy phát triển tại
+`http://127.0.0.1:5173`, hoặc build frontend để backend phục vụ tại `http://127.0.0.1:8000`.
+Xem [kết quả chạy thử và thiếu sót còn lại](backend/data/evaluation/VISUAL_AUDIT.md).
+
+Giai đoạn 4 — **Query Transformation**: LLM chuẩn hóa viết tắt, mở rộng/tách câu
+hỏi, truy xuất song song theo `doc_type` và gộp ngữ cảnh có ưu tiên `effective_year`.
+Xem [cấu hình LLM, chạy thử và kiểm thử](backend/app/services/retrieval/QUERY_TRANSFORMATION.md).
+
 Giai đoạn 3 — truy xuất lai: **Qdrant Dense + BM25 tiếng Việt → RRF Top 30
 → Cross-Encoder Top 6**, có lọc metadata và công cụ so sánh embedding.
 Xem [hướng dẫn cài đặt, build, search và đánh giá](backend/app/services/retrieval/README.md).
