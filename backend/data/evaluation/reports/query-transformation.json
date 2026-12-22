@@ -1,0 +1,381 @@
+{
+  "started_at": "2026-12-22T02:39:14.114952+00:00",
+  "model": "qwen2.5-3b-instruct-q4_k_m",
+  "base_url": "http://127.0.0.1:8081/v1",
+  "timeout": 90,
+  "prompt_sha256": "1096cd869d17c4dc8156ad2dd484b924230555e327cfa5639c2eb09d9f1f353b",
+  "dataset": "query-transform-dev.jsonl",
+  "dataset_sha256": "892787ed17376eb4ed729bc7757a943204504ae1f1c76ad7d7a3c5ec6f84fcfe",
+  "planning": [
+    {
+      "id": "mixed-debt",
+      "query": "Em nợ 4 tc thì có bị đuổi học với mất phòng KTX không?",
+      "success": true,
+      "plan": {
+        "original_query": "Em nợ 4 tc thì có bị đuổi học với mất phòng KTX không?",
+        "rewritten_query": "Nợ 4 tín chỉ có bị đuổi học và mất phòng ký tú túc xá không?",
+        "subqueries": [
+          {
+            "question": "Nợ 4 tín chỉ có bị đuổi học không?",
+            "intent": "education",
+            "expansions": [
+              "bị đuổi học với"
+            ]
+          },
+          {
+            "question": "Nợ 4 tín chỉ có mất phòng ký túc xá không?",
+            "intent": "dormitory",
+            "expansions": [
+              "mất phòng ký túc xá"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": true
+      },
+      "seconds": 1.5944614000036381
+    },
+    {
+      "id": "mixed-dismissal",
+      "query": "Nếu em bị buộc thôi học thì kết quả đã tích lũy có được bảo lưu và tiền phòng KTX còn lại có được hoàn không?",
+      "success": true,
+      "plan": {
+        "original_query": "Nếu em bị buộc thôi học thì kết quả đã tích lũy có được bảo lưu và tiền phòng KTX còn lại có được hoàn không?",
+        "rewritten_query": "Nếu em bị buộc thôi học thì kết quả đã tích lũy có được bảo lưu và tiền phòng ký túc xá còn lại có được hoàn không?",
+        "subqueries": [
+          {
+            "question": "Kết quả đã tích lũy có được bảo lưu khi bị buộc thôi học?",
+            "intent": "education",
+            "expansions": [
+              "bảo lưu học tập"
+            ]
+          },
+          {
+            "question": "Tiền phòng ký túc xá còn lại có được hoàn khi bị buộc thôi học?",
+            "intent": "dormitory",
+            "expansions": [
+              "hoàn lại tiền phòng"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 1.5074528000259306
+    },
+    {
+      "id": "mixed-registration",
+      "query": "Mỗi kỳ phải đăng ký tối thiểu bao nhiêu tc, còn lúc nhận phòng KTX phải mang giấy tờ gì?",
+      "success": true,
+      "plan": {
+        "original_query": "Mỗi kỳ phải đăng ký tối thiểu bao nhiêu tc, còn lúc nhận phòng KTX phải mang giấy tờ gì?",
+        "rewritten_query": "Đăng ký tối thiểu bao nhiêu tín chỉ mỗi kỳ?",
+        "subqueries": [
+          {
+            "question": "Mỗi kỳ phải đăng ký tối thiểu bao nhiêu tín chỉ?",
+            "intent": "education",
+            "expansions": [
+              "tín chỉ tối thiểu"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": false,
+        "decomposition_match": false,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 0.716125800012378
+    },
+    {
+      "id": "credit-abbreviation",
+      "query": "Trong 1 học kỳ chính em phải đăng ký ít nhất bao nhiêu tc?",
+      "success": true,
+      "plan": {
+        "original_query": "Trong 1 học kỳ chính em phải đăng ký ít nhất bao nhiêu tc?",
+        "rewritten_query": "Trong 1 học kỳ chính em phải đăng ký ít nhất bao nhiêu tín chỉ?",
+        "subqueries": [
+          {
+            "question": "Trong 1 học kỳ chính em phải đăng ký ít nhất bao nhiêu tín chỉ?",
+            "intent": "education",
+            "expansions": [
+              "tín chỉ cần đăng ký trong 1 học kỳ chính"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 0.8816153999941889
+    },
+    {
+      "id": "curriculum-abbreviation",
+      "query": "Thời gian tối đa hoàn thành ctđt là bao lâu?",
+      "success": true,
+      "plan": {
+        "original_query": "Thời gian tối đa hoàn thành ctđt là bao lâu?",
+        "rewritten_query": "Thời gian tối đa hoàn thành chương trình đào tạo là bao lâu?",
+        "subqueries": [
+          {
+            "question": "Thời gian tối đa hoàn thành chương trình đào tạo là bao lâu?",
+            "intent": "education",
+            "expansions": [
+              "thời gian tối đa hoàn thành chương trình đào tạo"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 0.8444475999858696
+    },
+    {
+      "id": "dorm-return",
+      "query": "Trả phòng KTX xong thì có mấy ngày để chuyển đồ ra ngoài?",
+      "success": true,
+      "plan": {
+        "original_query": "Trả phòng KTX xong thì có mấy ngày để chuyển đồ ra ngoài?",
+        "rewritten_query": "Sau khi trả phòng ký túc xá thì có mấy ngày để chuyển đồ ra ngoài?",
+        "subqueries": [
+          {
+            "question": "Sau khi trả phòng ký túc xá thì có mấy ngày để chuyển đồ ra ngoài?",
+            "intent": "dormitory",
+            "expansions": [
+              "hạn chót chuyển đồ sau khi trả phòng ký túc xá"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 0.9816999000031501
+    },
+    {
+      "id": "negation",
+      "query": "Ở KTX có được nuôi động vật trong phòng không?",
+      "success": true,
+      "plan": {
+        "original_query": "Ở KTX có được nuôi động vật trong phòng không?",
+        "rewritten_query": "Ở ký túc xá có được nuôi động vật trong phòng không?",
+        "subqueries": [
+          {
+            "question": "Ở ký túc xá có được nuôi động vật trong phòng không?",
+            "intent": "dormitory",
+            "expansions": [
+              "nuôi",
+              "động vật"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 0.8125318999809679
+    },
+    {
+      "id": "metadata-gap-b1",
+      "query": "Có B1 rồi thì em có được miễn học ngoại ngữ không?",
+      "success": true,
+      "plan": {
+        "original_query": "Có B1 rồi thì em có được miễn học ngoại ngữ không?",
+        "rewritten_query": "Có B1 rồi thì em có được miễn học ngoại ngữ không?",
+        "subqueries": [
+          {
+            "question": "Có B1 rồi thì em có được miễn học ngoại ngữ không?",
+            "intent": "education",
+            "expansions": [
+              "b1 với từ đồng nghĩa"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 0.7500342999992426
+    },
+    {
+      "id": "same-domain-multiple",
+      "query": "Nhận phòng KTX cần giấy tờ gì và khi trả phòng làm thế nào để lấy lại tiền cọc?",
+      "success": true,
+      "plan": {
+        "original_query": "Nhận phòng KTX cần giấy tờ gì và khi trả phòng làm thế nào để lấy lại tiền cọc?",
+        "rewritten_query": "Nhận phòng ký túc xá cần giấy tờ gì và khi trả phòng làm thế nào để lấy lại tiền cọc?",
+        "subqueries": [
+          {
+            "question": "Nhận phòng ký túc xá cần giấy tờ gì?",
+            "intent": "dormitory",
+            "expansions": [
+              "giấy tờ cần thiết để nhận phòng ký túc xá",
+              "thông tin cần có để nhận phòng ký túc xá"
+            ]
+          },
+          {
+            "question": "Khi trả phòng làm thế nào để lấy lại tiền cọc?",
+            "intent": "dormitory",
+            "expansions": [
+              "thao tác khi trả phòng để lấy lại tiền cọc",
+              "quy trình lấy lại tiền cọc khi trả phòng"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 1.783985100017162
+    },
+    {
+      "id": "unknown-weather",
+      "query": "Ngày mai trời có mưa không?",
+      "success": true,
+      "plan": {
+        "original_query": "Ngày mai trời có mưa không?",
+        "rewritten_query": "Ngày mai trời có mưa không?",
+        "subqueries": [
+          {
+            "question": "Ngày mai trời có mưa không?",
+            "intent": "unknown",
+            "expansions": [
+              "ngày mai có mưa không"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 0.5788802000170108
+    },
+    {
+      "id": "unknown-ambiguous",
+      "query": "Em bị phạt thì sao?",
+      "success": true,
+      "plan": {
+        "original_query": "Em bị phạt thì sao?",
+        "rewritten_query": "em bị phạt thì sao",
+        "subqueries": [
+          {
+            "question": "em bị phạt thì sao",
+            "intent": "education",
+            "expansions": [
+              "bị đuổi học",
+              "bị mất phòng ký túc xá"
+            ]
+          },
+          {
+            "question": "nếu em bị phạt thì sao",
+            "intent": "education",
+            "expansions": [
+              "bị đuổi học",
+              "bị mất phòng ký túc xá"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": false,
+        "decomposition_match": false,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 1.744931399996858
+    },
+    {
+      "id": "explicit-reference",
+      "query": "Điều 15 nội quy KTX quy định hội họp phải kết thúc lúc mấy giờ?",
+      "success": true,
+      "plan": {
+        "original_query": "Điều 15 nội quy KTX quy định hội họp phải kết thúc lúc mấy giờ?",
+        "rewritten_query": "Điều 15 nội quy ký túc xá quy định hội họp phải kết thúc lúc mấy giờ?",
+        "subqueries": [
+          {
+            "question": "điều 15 nội quy ký túc xá quy định hội họp phải kết thúc lúc mấy giờ",
+            "intent": "dormitory",
+            "expansions": [
+              "điều 15 nội quy ký túc xá quy định hội họp phải kết thúc lúc mấy giờ"
+            ]
+          }
+        ],
+        "mode": "llm",
+        "warnings": []
+      },
+      "checks": {
+        "intent_match": true,
+        "decomposition_match": true,
+        "shared_conditions_preserved": null
+      },
+      "seconds": 1.1470154999988154
+    }
+  ],
+  "notes": [
+    "Development set; labels are not independently reviewed.",
+    "Automated checks do not establish semantic equivalence or answer accuracy."
+  ],
+  "installation": {
+    "runtime_release": "b13578",
+    "runtime_asset": "llama-b13578-bin-win-vulkan-x64.zip",
+    "runtime_sha256": "a7d0cd70095bb3253125d0c29a4db8f0424cb94f7171de1521ec4b314519e5a0",
+    "model_repository": "bartowski/Qwen2.5-3B-Instruct-GGUF",
+    "model_revision": "f302c64a2269a69fb27b2f9473b362f5bb8e78d8",
+    "model_file": "Qwen2.5-3B-Instruct-Q4_K_M.gguf",
+    "model_sha256": "9c9f56a391a3abbd5b89d0245bf6106081bcc3173119d4229235dd9d23253f94"
+  },
+  "planning_summary": {
+    "count": 12,
+    "valid_plans": 12,
+    "valid_plan_rate": 1.0,
+    "mean_seconds": 1.1119317750029343,
+    "intent_match_rate": 0.8333333333333334,
+    "intent_match_count": 12,
+    "decomposition_match_rate": 0.8333333333333334,
+    "decomposition_match_count": 12,
+    "shared_conditions_preserved_rate": 1.0,
+    "shared_conditions_preserved_count": 1
+  }
+}

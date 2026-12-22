@@ -1,0 +1,6 @@
+{
+  "model": "qwen2.5-3b-instruct-q4_k_m",
+  "base_url": "http://127.0.0.1:8081/v1",
+  "timeout": 90,
+  "structured_output": true
+}
